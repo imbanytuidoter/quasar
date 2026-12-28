@@ -13,16 +13,13 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Keypair } from '@stellar/stellar-sdk';
 import { serve } from '@hono/node-server';
-import { x402Facilitator } from '@x402/core/facilitator';
 import { decodePaymentResponseHeader } from '@x402/core/http';
-import { createEd25519Signer } from '@x402/stellar';
-import { ExactStellarScheme } from '@x402/stellar/exact/facilitator';
 import { formatAmount, parseAmount } from './js/amounts.js';
 import { Chain, TESTNET, XLM as token, address, friendbot, settled } from './js/chain.js';
 import { writeJson } from './js/store.js';
 import { Wallet } from './js/wallet.js';
 import { seconds } from './js/web.js';
-import { TESTNET_ID } from './x402/scheme.js';
+import { ownFacilitator } from './x402/facilitator.js';
 import { createService } from './x402/service.js';
 
 const TIMES = Number(process.argv[2] ?? 10);
@@ -35,12 +32,12 @@ process.once('exit', () => rmSync(home, { recursive: true, force: true }));
 process.once('SIGINT', () => process.exit(130)); // Ctrl+C, which would leave the keys behind
 
 console.log('Opening the accounts');
-const [seller, ordinary, ...payers] = Array.from({ length: 6 }, () => Keypair.random());
-const [wallet] = await Promise.all([Wallet.create({ home }), ...[seller, ordinary, ...payers].map((keys) => friendbot(keys.publicKey()))]);
+const [seller, ordinary] = [Keypair.random(), Keypair.random()];
+const [wallet, facilitator] = await Promise.all([
+  Wallet.create({ home }), ownFacilitator(friendbot, 4), ...[seller, ordinary].map((keys) => friendbot(keys.publicKey())),
+]);
 
 // The shop, which writes down what it was paid for each page. It can give a page again to who has paid for it.
-const signers = payers.map((keys) => createEd25519Signer(keys.secret(), TESTNET_ID));
-const facilitator = new x402Facilitator().register(TESTNET_ID, new ExactStellarScheme(signers));
 const app = createService({ payTo: seller.publicKey(), asset: token, amount: units(PRICE), facilitator });
 const paid = new Map(); // the transactions for each page
 let atWork = 0; // on this many requests

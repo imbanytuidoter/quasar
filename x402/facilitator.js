@@ -6,18 +6,24 @@ import { x402Facilitator } from '@x402/core/facilitator';
 import { HTTPFacilitatorClient } from '@x402/core/server';
 import { createEd25519Signer } from '@x402/stellar';
 import { ExactStellarScheme } from '@x402/stellar/exact/facilitator';
-import { Chain, friendbot } from '../js/chain.js';
+import { BID, Chain, friendbot } from '../js/chain.js';
+import { MOST_FEE } from '../js/lifetime.js';
 import { TESTNET_ID, landed } from './scheme.js';
 
 const PUBLIC = 'https://www.x402.org/facilitator';
 const ANSWER_WITHIN = 15_000; // milliseconds
 const REMEMBERED = 3_600_000; // milliseconds, much longer than a signature lives
 
-/** One on this computer, with a key of its own for the fees. */
-export async function ownFacilitator(fund) {
-  const keys = Keypair.random();
-  await fund(keys.publicKey());
-  return new x402Facilitator().register(TESTNET_ID, new ExactStellarScheme([createEd25519Signer(keys.secret(), TESTNET_ID)]));
+/**
+ * One on this computer, with `many` keys of its own for the fees. A key gets one payment into a ledger. This one offers more for a
+ * place there than the least: a full ledger has none for that.
+ */
+export async function ownFacilitator(fund, many = 1) {
+  const keys = Array.from({ length: many }, () => Keypair.random());
+  await Promise.all(keys.map((k) => fund(k.publicKey())));
+  const signers = keys.map((k) => createEd25519Signer(k.secret(), TESTNET_ID));
+  const fees = { inclusionFeeStroops: BID, maxTransactionFeeStroops: BID + MOST_FEE };
+  return new x402Facilitator().register(TESTNET_ID, new ExactStellarScheme(signers, fees));
 }
 
 /** What a facilitator says of a transaction it has sent is an answer, also when it comes with an HTTP error. */

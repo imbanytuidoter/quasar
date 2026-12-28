@@ -6,7 +6,7 @@ import { approvalKey, lifetime } from '../js/lifetime.js';
 
 const VALID = 60; // ledgers
 /** More than any of these calls takes: what has not been tried has no measure of its own. */
-const ROOM = [60_000_000, 50_000, 50_000]; // instructions, bytes read and bytes written
+const ROOM = [20_000_000, 5_000, 5_000]; // instructions, bytes read and bytes written
 const FEE = 20_000_000; // stroops at most. What is left over comes back
 
 /**

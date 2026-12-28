@@ -27,14 +27,15 @@ async function sending(operation, key, service, { reads = [], changes = [] } = {
     getTransaction: async () => ({ status: 'FAILED', diagnosticEventsXdr: NotApproved.events.map((e) => xdr.DiagnosticEvent.fromXDR(e, 'base64')) }),
   });
   const refusal = await insist(chain, operation, { account, key }, service).then(() => assert.fail('it went through'), (e) => e);
-  const { resources: { footprint }, resourceFee } = chain.sent.toEnvelope().value.tx.ext.value;
-  return { refusal, tx: chain.sent, reads: names(footprint.readOnly), changes: names(footprint.readWrite), resourceFee };
+  const { resources, resourceFee } = chain.sent.toEnvelope().value.tx.ext.value;
+  const { footprint } = resources;
+  return { refusal, tx: chain.sent, reads: names(footprint.readOnly), changes: names(footprint.readWrite), resources, resourceFee };
 }
 
 test('a payment that the account refuses is sent all the same, and the refusal has a transaction', async () => {
   const [key, money] = [new AgentKey(), new Contract(token).getFootprint()];
   const payment = call(token, 'transfer', address(account), address(to), amount(5n));
-  const { refusal, tx, reads, changes, resourceFee } = await sending(payment, key, { token, to }, { changes: [money] });
+  const { refusal, tx, reads, changes, resources, resourceFee } = await sending(payment, key, { token, to }, { changes: [money] });
   assert.ok(refusal instanceof Refused);
   assert.deepEqual([refusal.code, refusal.hash], ['NotApproved', Buffer.from(tx.hash()).toString('hex')]);
   const [entry] = tx.operations[0].auth;
@@ -44,6 +45,8 @@ test('a payment that the account refuses is sent all the same, and the refusal h
   assert.deepEqual(changes, names([money]));
   assert.deepEqual([reads.length, reads.includes(names([self])[0]), reads.includes(names([approvalKey(account, { token, to })])[0])], [3, true, true], 'the account, its code and the approval');
   assert.ok(Number(tx.fee) > Number(resourceFee) && resourceFee > 0n);
+  // On 28 December 2026 five full ledgers in a row had no room for 50,000 bytes, and then the network forgets a transaction.
+  assert.deepEqual([resources.diskReadBytes, resources.writeBytes], [5_000, 5_000]);
 });
 
 // The network does not take a transaction that names the same thing twice.

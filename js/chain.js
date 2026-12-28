@@ -84,7 +84,7 @@ function placeOf({ contractIdPreimage }) {
 // Transactions need a source even when nobody will send them from there: reading, and x402 payments,
 // which the facilitator rebuilds with an account of its own. This one belongs to nobody.
 const NOBODY = 'GAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAWHF';
-const BID = '100000'; // stroops at most for a place in a ledger. The network takes what it needs, BASE_FEE unless there is a crowd
+export const BID = 1_000_000; // stroops at most for a place in a ledger. The network takes what it needs, BASE_FEE unless there is a crowd
 const DEAREST = 100_000_000; // stroops, 10 XLM. No change costs more than one, not even the first account on a network that has been wiped
 const ANSWER_WITHIN = 20_000; // milliseconds
 const SOON = 5_000; // for what is asked over and over, so that a server which has fallen silent costs little time
@@ -184,7 +184,7 @@ export class Chain {
       const { hostFunction } = operation.body.invokeHostFunctionOp;
       ready = Operation.invokeHostFunction({ func: hostFunction, auth: [await authorization(invocationOf(hostFunction), as, now.sequence + ledgers)] });
     }
-    const [from, fee] = source === NOBODY ? [new Account(NOBODY, '0'), BASE_FEE] : [await this.#ask(() => this.#payingAccount(source)), BID];
+    const [from, fee] = source === NOBODY ? [new Account(NOBODY, '0'), BASE_FEE] : [await this.#ask(() => this.#payingAccount(source)), String(BID)];
     const builder = new TransactionBuilder(from, { fee, networkPassphrase: TESTNET.passphrase }).addOperation(ready)
       .setTimebounds(0, now ? Number(now.closeTime) + SEND_WITHIN : 0);
     const draft = (touches ? builder.setSorobanData(touches) : builder).build();

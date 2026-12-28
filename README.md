@@ -109,10 +109,10 @@ Unless told otherwise, the official client pays only in dollar tokens. The price
 
 | Command | What you see | Takes |
 |---|---|---|
-| `npm run verify` | Checks [our recorded run](docs/testnet.md) against Stellar's public ledger: every payment, every refusal, and which key signed it. It needs no key and sends nothing | 3 s |
-| `npm run crashes` | Kills the official client and Quasar at ten moments of a purchase and counts what each page has cost. `npm run crashes 100` is the run above | 4 min |
-| `npm run try` | The crash by hand, in your browser: you kill the agent and start it again, you are its owner, and then a thief who has its key | 2 min |
-| `npm test` | 531 tests, without the network | 1 min |
+| `npm run verify` | Checks [our recorded run](docs/testnet.md) against Stellar's public ledger: every payment, every refusal, and which key signed it. It needs no key and sends nothing | 3&nbsp;s |
+| `npm run crashes` | Kills the official client and Quasar at ten moments of a purchase and counts what each page has cost. `npm run crashes 100` is the run above | 4&nbsp;min |
+| `npm run try` | The crash by hand, in your browser: you kill the agent and start it again, you are its owner, and then a thief who has its key | 2&nbsp;min |
+| `npm test` | 533 tests, without the network | 1&nbsp;min |
 
 `npm run try` prints the address of a page on your computer, the same one that is [online](https://imbanytuidoter.github.io/quasar/try/). Quasar, the shop and the facilitator all run in that page. A
 facilitator is the service that checks a payment and submits it to the network, and the public one at x402.org does not answer web
@@ -230,17 +230,17 @@ with this one.
 
 ## Tests
 
-`npm test` runs 531 tests without the network. Those of the panel and of the page to try run in a browser without a window,
+`npm test` runs 533 tests without the network. Those of the panel and of the page to try run in a browser without a window,
 and are skipped if there is none. `npm run test:contract` runs 22 tests of the contract, with every rule and every refusal, and
-needs Rust. [A workflow](.github/workflows/test.yml) for GitHub runs `npm test` and the linter on Ubuntu, macOS and Windows, and
-the contract's tests on Ubuntu.
+needs Rust. [GitHub](https://github.com/imbanytuidoter/quasar/actions/workflows/test.yml) runs all of them and the linter after
+each change, on Ubuntu, macOS and Windows, those of the contract on Ubuntu only. One test, which is about file permissions, is
+skipped on Windows.
 
 The built contract is in the repository, so Rust is needed only to change it. Built from this source with Stellar CLI 30.1.0 and
 Rust 1.98.0 it comes out byte for byte the same, SHA-256 `3e3cd0c3cb952876119c6c5b0ba3fbe63c954220a86ba1d7e142fe3ef75d1f65`,
 which is also the code hash of [the account on chain](https://stellar.expert/explorer/testnet/contract/CBLDKLDF4C4NE2ZEOSHPABF5EEQ4CHEDLO6FKGPYNFI5S3II5MWWHRX7).
 
-The demo and all tests but one, which is about file permissions, were run on Windows 11. On Ubuntu 22.04 all but those in a
-browser were run. Which file does what is in [AGENTS.md](AGENTS.md#where-things-are).
+The demo was run on Windows 11 and on Ubuntu 22.04. Which file does what is in [AGENTS.md](AGENTS.md#where-things-are).
 
 MIT licence, see [LICENSE](LICENSE). The ML-DSA check in the contract follows Stellar's own
 [`ml_dsa_account`](https://github.com/stellar/soroban-examples/tree/main/ml_dsa_account) example.

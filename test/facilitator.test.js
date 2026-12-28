@@ -7,7 +7,7 @@ import { xdr } from '@stellar/stellar-sdk';
 import { ExactStellarScheme } from '@x402/stellar/exact/facilitator';
 import { address, amount } from '../js/chain.js';
 import { AgentKey } from '../js/keys.js';
-import { accountsOf, findFacilitator } from '../x402/facilitator.js';
+import { accountsOf, findFacilitator, ownFacilitator } from '../x402/facilitator.js';
 import { QuasarExactScheme } from '../x402/scheme.js';
 import { NOBODY, byHand, contract, matching, offer, offline, onNetwork, running, silent } from './helpers.js';
 
@@ -153,6 +153,22 @@ test('without it the same code runs on this computer, with a key of its own', as
     assert.deepEqual(Object.values(signers).flat(), funded);
     assert.equal(funded.length, 1);
   }
+});
+
+// The public one offers the least, 100 stroops, and a full ledger has no place for that. So whoever comes second offers more.
+test('the one here offers more for a place in a ledger, and pays no more for the rest', async (t) => {
+  const facilitator = await ownFacilitator(async () => {});
+  const { mock } = t.mock.method(ExactStellarScheme.prototype, 'settle', async () => done);
+  assert.deepEqual(await facilitator.settle(...payment), done);
+  const [{ this: { inclusionFeeStroops: bid, maxTransactionFeeStroops: most } }] = mock.calls;
+  assert.deepEqual([bid, most - bid], [1_000_000, 50_000]);
+});
+
+test('with several keys it gets several payments into one ledger', async () => {
+  const funded = [];
+  const facilitator = await ownFacilitator(async (key) => funded.push(key), 3);
+  assert.equal(funded.length, 3);
+  assert.deepEqual(Object.values(facilitator.getSupported().signers).flat(), funded);
 });
 
 test('one that does not even say what it can do is not waited for', async (t) => {

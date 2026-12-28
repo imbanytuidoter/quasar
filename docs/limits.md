@@ -37,11 +37,13 @@ audit of the contract, its upload there, and the network's own addresses in `js/
   computer, or from a new container, pays. Keep [that folder](use.md#keys) on a disk that stays.
 - **Purchases wait for each other within one program only.** Two programs with payments at the same moment can still meet at
   x402.org. Then one of them is told that nothing was paid.
+- **Ledgers can be full.** x402.org offers the least for a place in one, so a payment that it submits can be left out. Then nothing
+  was paid. What Quasar submits by itself offers up to 0.1 XLM, and is charged as much as the cheapest place in that ledger.
 - **An agent is handed text and images.** It pays for a PDF or another file too, and gets one line that says what it was. Text over
   100,000 characters is cut. The command line and JavaScript give all of it.
 - **Pages over 4 MB are not kept** for the next call.
 - **On Windows the server ends together with its agent**, so a page that has not come by then depends on the seller. It is the same
-  in a systemd service or a container that ends with the agent. macOS was not tried.
+  in a systemd service or a container that ends with the agent. On macOS only [a test](../test/cli.test.js) of this was run.
 
 ## Keys and limits
 

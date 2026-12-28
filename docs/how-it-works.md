@@ -52,7 +52,7 @@ first program. At
 we killed an agent as soon as its
 [1 XLM](https://stellar.expert/explorer/testnet/tx/bac790b36312fdc53a3c6a6eaa1cc2521ed1072cee0860ad3086e4c7f8585ab6) had left.
 Started again, it got the page for that payment. Windows ends the server together with its agent, and then the saved payment is
-what is left. macOS was not tried.
+what is left. On macOS [a test](../test/cli.test.js) of this passes, but no real agent was killed there.
 
 **The answer of the server is lost.** It cannot tell whether its answer has arrived. So the same call within a minute gets the
 same page once more, for nothing. If the money has left and no page came, that is told once more too. Only the call after that

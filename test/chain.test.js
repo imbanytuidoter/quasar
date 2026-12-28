@@ -225,7 +225,7 @@ test('a change offers more for its place in a ledger than the least', async () =
   await chain.change(payment, { as });
   await chain.prepare(payment, { as });
   await chain.look(account, 'agent');
-  assert.deepEqual(chain.simulated.map((tx) => tx.fee), ['100000', '100', '100']);
+  assert.deepEqual(chain.simulated.map((tx) => tx.fee), ['1000000', '100', '100']);
 });
 
 // It comes from the server, and is taken from the owner's key.
@@ -236,8 +236,8 @@ test('a change is not sent for a fee that no change costs', async () => {
     Object.assign(chain.server, { sendTransaction: async () => ({ status: 'PENDING' }), getTransaction: async () => ({ status: 'SUCCESS' }) });
     return chain.change(payment, { as });
   };
-  assert.ok((await change(99_900_000)).hash);
-  await assert.rejects(change(99_900_001), /asks for a network fee of 10\.0000001 XLM.* Nothing was sent/);
+  assert.ok((await change(99_000_000)).hash);
+  await assert.rejects(change(99_000_001), /asks for a network fee of 10\.0000001 XLM.* Nothing was sent/);
 });
 
 // The library has a question for this account too, but takes any trouble with it for an account that is not there.
