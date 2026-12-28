@@ -1,0 +1,165 @@
+{
+  "network": "testnet",
+  "startedAt": "2026-12-27T01:26:52.814Z",
+  "done": [
+    {
+      "what": "Owner approves the service: 1.5 XLM a day, 0.5 a payment, for 30 days",
+      "hash": "9081413cab0037751d4104eb6c07ede41f12abab2d95691ccbd61896624e11f1",
+      "link": "https://stellar.expert/explorer/testnet/tx/9081413cab0037751d4104eb6c07ede41f12abab2d95691ccbd61896624e11f1",
+      "feeXlm": 0.0181174
+    },
+    {
+      "what": "Owner approves another address for 25 seconds",
+      "hash": "97a250170ba907b445f2342afb4857034b555640ee9cb36f6ba02c75d1f68c28",
+      "link": "https://stellar.expert/explorer/testnet/tx/97a250170ba907b445f2342afb4857034b555640ee9cb36f6ba02c75d1f68c28",
+      "feeXlm": 0.0180887
+    },
+    {
+      "what": "Agent is killed after paying. Started again, it gets the page for the same payment",
+      "hash": "865e03ba9919aecd371063031aed2fc9504a6c1044fa2b5655a5d21d9dcb37ba",
+      "link": "https://stellar.expert/explorer/testnet/tx/865e03ba9919aecd371063031aed2fc9504a6c1044fa2b5655a5d21d9dcb37ba",
+      "feeXlm": 0.0011937
+    },
+    {
+      "what": "Agent is killed after paying a service that cannot give the page again. Started again, it is told so and pays nothing",
+      "hash": "6b2672f2b5945be4c72a4aa017500164b77d33c1892deea1ba5b9c48b340ce59",
+      "link": "https://stellar.expert/explorer/testnet/tx/6b2672f2b5945be4c72a4aa017500164b77d33c1892deea1ba5b9c48b340ce59",
+      "feeXlm": 0.0011937
+    },
+    {
+      "what": "Agent pays over x402",
+      "hash": "0e68db8a1d3155bcaf02f86dcf91103b68fa4ecb048ff28f3ef0ef1e26367ae9",
+      "link": "https://stellar.expert/explorer/testnet/tx/0e68db8a1d3155bcaf02f86dcf91103b68fa4ecb048ff28f3ef0ef1e26367ae9",
+      "feeXlm": 0.0011937
+    },
+    {
+      "what": "Agent pays, the connection breaks, and the page comes for the same payment",
+      "hash": "de346a1e207f3dd96a35436ae580019906c14b30615e38bea422bc73bd51186c",
+      "link": "https://stellar.expert/explorer/testnet/tx/de346a1e207f3dd96a35436ae580019906c14b30615e38bea422bc73bd51186c",
+      "feeXlm": 0.0011937
+    },
+    {
+      "what": "Agent key pays the service all that is left today",
+      "hash": "2eed5735a9712645bf0ec00618fd4ce4596d1a5874f7fc416250d2ddcbfd05c0",
+      "link": "https://stellar.expert/explorer/testnet/tx/2eed5735a9712645bf0ec00618fd4ce4596d1a5874f7fc416250d2ddcbfd05c0",
+      "feeXlm": 0.0011837
+    },
+    {
+      "what": "Owner replaces the agent key",
+      "hash": "23ed57434ea877f4d093c3a28beb0c5fdaf88bdb9eb952dc3ee7a3232a27b43b",
+      "link": "https://stellar.expert/explorer/testnet/tx/23ed57434ea877f4d093c3a28beb0c5fdaf88bdb9eb952dc3ee7a3232a27b43b",
+      "feeXlm": 0.0018768
+    },
+    {
+      "what": "Owner pays over x402 with ML-DSA",
+      "hash": "9da334f80eca4a1da125bf0bfd01db5e43b140b253773cbf9b3f8ba51d5f71ba",
+      "link": "https://stellar.expert/explorer/testnet/tx/9da334f80eca4a1da125bf0bfd01db5e43b140b253773cbf9b3f8ba51d5f71ba",
+      "feeXlm": 0.0017694
+    },
+    {
+      "what": "Owner replaces the owner key",
+      "hash": "89baf780614cc8651b9543e840a114d1dafb64a5fd5b0a72c1ff75762ee397ba",
+      "link": "https://stellar.expert/explorer/testnet/tx/89baf780614cc8651b9543e840a114d1dafb64a5fd5b0a72c1ff75762ee397ba",
+      "feeXlm": 0.0041751
+    },
+    {
+      "what": "Owner sends 10 XLM out with the new key",
+      "hash": "fcf9cf797e1f425f1a9b5b2b5fc8b001ac531f41bbc7141af6584d95c8f5d923",
+      "link": "https://stellar.expert/explorer/testnet/tx/fcf9cf797e1f425f1a9b5b2b5fc8b001ac531f41bbc7141af6584d95c8f5d923",
+      "feeXlm": 0.0017594
+    }
+  ],
+  "refused": [
+    {
+      "what": "Agent pays a service that was not approved",
+      "code": "NotApproved",
+      "hash": "fe746b6044728a327f2eec94428a5a0230234bcec959d4d0f8e97b5a16a8ba73",
+      "link": "https://stellar.expert/explorer/testnet/tx/fe746b6044728a327f2eec94428a5a0230234bcec959d4d0f8e97b5a16a8ba73"
+    },
+    {
+      "what": "Agent key pays the same a second time at the same moment",
+      "code": "OverDailyLimit",
+      "hash": "18fea04a79112890de60b10d04220e6dad64d38413155b149f05c5d7046e3413",
+      "link": "https://stellar.expert/explorer/testnet/tx/18fea04a79112890de60b10d04220e6dad64d38413155b149f05c5d7046e3413"
+    },
+    {
+      "what": "Agent pays above the daily limit",
+      "code": "OverDailyLimit",
+      "hash": "1ddfd6915838f6ba926c0cfb2f75fdcc2c0304a7fbe82b775da1cd50d7982897",
+      "link": "https://stellar.expert/explorer/testnet/tx/1ddfd6915838f6ba926c0cfb2f75fdcc2c0304a7fbe82b775da1cd50d7982897"
+    },
+    {
+      "what": "Agent key pays more than one payment may be",
+      "code": "OverPaymentLimit",
+      "hash": "11f910114a2f34b9a9db9dd1521eed189bb5dd448e00947189f7111d4782cf62",
+      "link": "https://stellar.expert/explorer/testnet/tx/11f910114a2f34b9a9db9dd1521eed189bb5dd448e00947189f7111d4782cf62"
+    },
+    {
+      "what": "Agent key sends money to a stranger",
+      "code": "NotApproved",
+      "hash": "6cd86d14cdfdb189b5b98a3c462514380a99bd5fb3f5242481ca2cac20f74844",
+      "link": "https://stellar.expert/explorer/testnet/tx/6cd86d14cdfdb189b5b98a3c462514380a99bd5fb3f5242481ca2cac20f74844"
+    },
+    {
+      "what": "Agent key raises its own limit",
+      "code": "NotAPayment",
+      "hash": "8e4142bad5fb18c2e60cb1a39ec65a546a075e7ce815f69ca45295b60a5bdb9b",
+      "link": "https://stellar.expert/explorer/testnet/tx/8e4142bad5fb18c2e60cb1a39ec65a546a075e7ce815f69ca45295b60a5bdb9b"
+    },
+    {
+      "what": "Agent key replaces itself",
+      "code": "NotAPayment",
+      "hash": "ae754388b6d07c2e6dc422da79ae2f6803ebe1ae898599ada2e569009e400d9e",
+      "link": "https://stellar.expert/explorer/testnet/tx/ae754388b6d07c2e6dc422da79ae2f6803ebe1ae898599ada2e569009e400d9e"
+    },
+    {
+      "what": "Agent key pays after the approval has run out",
+      "code": "Expired",
+      "hash": "f92bb5df70c163f19e549e485f193753ff04f6d8f9d0c45a44bbf58876a71679",
+      "link": "https://stellar.expert/explorer/testnet/tx/f92bb5df70c163f19e549e485f193753ff04f6d8f9d0c45a44bbf58876a71679"
+    },
+    {
+      "what": "Replaced agent key pays",
+      "code": "BadSignature",
+      "hash": "b75174eeef04417227283393e3b4aa19454f9d81c155aac571bda4209c09e604",
+      "link": "https://stellar.expert/explorer/testnet/tx/b75174eeef04417227283393e3b4aa19454f9d81c155aac571bda4209c09e604"
+    },
+    {
+      "what": "Replaced owner key pays",
+      "code": "BadSignature",
+      "hash": "ef905df55c551e4fb0ae432a0dee0c82acd205fa8e5b727dadf23290bc768975",
+      "link": "https://stellar.expert/explorer/testnet/tx/ef905df55c551e4fb0ae432a0dee0c82acd205fa8e5b727dadf23290bc768975"
+    }
+  ],
+  "account": "CBLDKLDF4C4NE2ZEOSHPABF5EEQ4CHEDLO6FKGPYNFI5S3II5MWWHRX7",
+  "accountLink": "https://stellar.expert/explorer/testnet/contract/CBLDKLDF4C4NE2ZEOSHPABF5EEQ4CHEDLO6FKGPYNFI5S3II5MWWHRX7",
+  "facilitator": "https://www.x402.org/facilitator",
+  "ordinary": {
+    "account": "GBLAIYMA4WMQQDGX56XCMTJ2OMIJVIIX3SF4CP4USFFYIQ4ZH6PCGZ3W",
+    "accountLink": "https://stellar.expert/explorer/testnet/account/GBLAIYMA4WMQQDGX56XCMTJ2OMIJVIIX3SF4CP4USFFYIQ4ZH6PCGZ3W",
+    "paid": [
+      {
+        "what": "An ordinary account pays, and the program is killed before the page comes",
+        "hash": "853d44412a6d32e32f5cb6737b39c4f586f080ec1e5d46639e70ce1f7cb4ebc2",
+        "link": "https://stellar.expert/explorer/testnet/tx/853d44412a6d32e32f5cb6737b39c4f586f080ec1e5d46639e70ce1f7cb4ebc2"
+      },
+      {
+        "what": "The program pays a second time for the page",
+        "hash": "bb1c395a7e7117f276f63f00b9cea93770477babaa7aa793988b1ec2db3f496c",
+        "link": "https://stellar.expert/explorer/testnet/tx/bb1c395a7e7117f276f63f00b9cea93770477babaa7aa793988b1ec2db3f496c"
+      }
+    ]
+  },
+  "remembering": {
+    "account": "GAUZYUKDYDIHM5GTJ7MLT7K4LCNTGRLYZY2P7UMOOM6L2VTVU7NDBYOM",
+    "accountLink": "https://stellar.expert/explorer/testnet/account/GAUZYUKDYDIHM5GTJ7MLT7K4LCNTGRLYZY2P7UMOOM6L2VTVU7NDBYOM",
+    "paid": [
+      {
+        "what": "With the memory the program gets the page for the same payment",
+        "hash": "03a271940de3ca472022b9fbefb952dd0de59babda02b1fb272faf7ae211131a",
+        "link": "https://stellar.expert/explorer/testnet/tx/03a271940de3ca472022b9fbefb952dd0de59babda02b1fb272faf7ae211131a"
+      }
+    ]
+  },
+  "finishedAt": "2026-12-27T01:29:09.175Z"
+}

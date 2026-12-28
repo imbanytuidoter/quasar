@@ -1,0 +1,134 @@
+@font-face { font-family: Golos; src: url(golos.woff2) format('woff2'); font-weight: 400 900; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fcfdfe, #0d1a30);
+  --ink: light-dark(#0d2242, #eef2f8);
+  --soft: light-dark(#465672, #b4c0d3);
+  --line: light-dark(#d5dce6, #2c3c58);
+  --fill: light-dark(#eaf1e2, #17294a);
+  --edge-of-field: light-dark(#7f8da3, #6f82a3);
+  --stop: light-dark(#9c2f22, #ffa694);
+  --focus: light-dark(#2a63b8, #ffd23a);
+  --edge: max(34px, calc(50vw - 600px));
+  --wire: max(100vw, 1300px);
+}
+
+* { box-sizing: border-box; margin: 0; min-width: 0; }
+[hidden] { display: none !important; }
+ul, ol { list-style: none; padding: 0; }
+body { background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.5 Golos, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+
+/* The wire: one swallow for every service the agent may pay. The sky is as high as the words over the
+   birds need, or higher if the window has room, but the limits and the agent key stay in sight. Large
+   letters can make it higher than the picture, which then has no edge at the top. */
+header { position: relative; display: grid; align-items: center; min-height: min(27.8vw, 40vh); padding-bottom: calc(.101 * var(--wire) + 1.3rem); overflow: hidden; background: #8fc4ee; color: #0d2242; }
+.wire { position: absolute; left: 50%; bottom: calc(-.0455 * var(--wire)); width: var(--wire); aspect-ratio: 1600 / 600; transform: translateX(-50%); background: url(wire.webp) 0 0 / 100% 100%; mask-image: linear-gradient(transparent, #000 12%); }
+.bird { position: absolute; top: 61.667%; width: 6.5%; aspect-ratio: 1; opacity: 0; background: url(birds.webp) 0 0 / 700% 100%; }
+.bird.here { opacity: 1; }
+.bird:nth-child(1) { left: 28.55%; }
+.bird:nth-child(2) { left: 35.419%; background-position-x: 16.667%; }
+.bird:nth-child(3) { left: 40.688%; background-position-x: 33.333%; }
+.bird:nth-child(4) { left: 45.963%; background-position-x: 50%; }
+.bird:nth-child(5) { left: 52.831%; background-position-x: 66.667%; }
+.bird:nth-child(6) { left: 58.1%; background-position-x: 83.333%; }
+.bird:nth-child(7) { left: 63.369%; background-position-x: 100%; }
+.flight { position: absolute; width: 8.6%; aspect-ratio: 1; margin: -1.6% 0 0 -1%; background: url(flight.webp) 0 0 / 800% 100%; animation: wings .34s steps(8, jump-none) infinite; }
+@keyframes wings { to { background-position-x: 100%; } }
+
+.top { position: absolute; inset: 22px var(--edge) auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 1rem; font-weight: 600; }
+.logo { padding-left: 1.98em; background: url(logo.svg) left / contain no-repeat; font-weight: 700; font-size: 1.55rem; letter-spacing: -.045em; line-height: 1.74; }
+.sum { position: relative; padding: 30px calc(var(--edge) + 9rem) 0; text-align: center; }
+h1 { font-weight: 600; font-size: clamp(2.3rem, 5vw, 3.9rem); letter-spacing: -.045em; line-height: 1.05; text-wrap: balance; overflow-wrap: anywhere; }
+.sum p { margin-top: .5rem; font-size: 1.2rem; font-weight: 500; letter-spacing: -.01em; text-wrap: balance; }
+
+main { display: grid; grid-template: auto 1fr / minmax(0, 1fr) 15.5rem; gap: 3rem 4.5rem; padding: 2.4rem var(--edge) 6rem; }
+h2 { font-weight: 600; font-size: 1.5rem; letter-spacing: -.03em; line-height: 1.2; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.empty { margin-top: 1rem; color: var(--soft); }
+
+button { min-width: min-content; min-height: 44px; padding: 0 1.15rem; border: 0; border-radius: 11px; background: var(--ink); color: var(--bg); font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; }
+button:active { transform: translateY(1px); }
+button:disabled { opacity: .55; cursor: default; transform: none; }
+.quiet { background: var(--fill); color: var(--ink); }
+.stop { color: var(--stop); }
+.actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+
+:is(#requests, #unfinished) li { display: flex; justify-content: space-between; align-items: center; gap: 1rem 2.4rem; margin-top: 1.2rem; padding: 1.3rem 1.6rem; border-radius: 16px; background: var(--fill); }
+#requests .quiet { background: transparent; }
+#requests .actions { flex: none; margin: 0; }
+q { display: block; overflow-wrap: anywhere; }
+
+#services { margin-top: 1.1rem; }
+#services li { display: grid; grid-template-columns: minmax(14rem, 1fr) minmax(0, auto) auto; align-items: center; gap: .2rem 2.4rem; padding: 1.15rem 0; transition: opacity .4s; }
+#services li + li { border-top: 1px solid var(--line); }
+#services li.leaving { opacity: .35; }
+.name { font-weight: 600; font-size: 1.15rem; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.rules { color: var(--soft); }
+.left { text-align: right; font-size: 1.65rem; font-weight: 600; letter-spacing: -.035em; line-height: 1.15; overflow-wrap: anywhere; }
+.left small { display: block; font-size: 1rem; font-weight: 400; letter-spacing: 0; color: var(--soft); }
+.left.none { color: var(--stop); }
+#services .actions { margin: 0; flex-wrap: nowrap; }
+
+#approve { margin-top: 1.2rem; scroll-margin-bottom: 7rem; padding: 1.5rem 1.6rem 1.6rem; border-radius: 16px; background: var(--fill); }
+#approve .quiet { background: transparent; }
+h3 { font-weight: 600; font-size: 1.2rem; letter-spacing: -.02em; margin-bottom: 1rem; overflow-wrap: anywhere; }
+label { display: block; margin-bottom: .4rem; font-weight: 500; }
+input, select { width: 100%; height: 46px; padding: 0 .9rem; border: 1px solid var(--edge-of-field); border-radius: 11px; background: var(--bg); color: var(--ink); font: inherit; }
+.line { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; }
+.line:has([hidden]) { grid-template-columns: minmax(0, 1fr); }
+.fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 1rem; margin-top: 1.1rem; }
+.ask + .limits { margin-top: 1.2rem; }
+#offer { overflow-wrap: anywhere; }
+.error { color: var(--stop); font-weight: 500; overflow-wrap: anywhere; }
+.error:not(:empty) { margin-top: 1rem; }
+
+#payments { margin-top: .7rem; }
+#payments li { display: flex; flex-wrap: wrap; gap: 0 1rem; padding: .5rem 0; }
+#payments time { width: 4rem; color: var(--soft); }
+#payments span { display: flex; flex: 1 8.6rem; flex-wrap: wrap; white-space: pre; }
+#payments b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; font-weight: inherit; }
+#payments a { margin-left: auto; font-weight: 600; overflow-wrap: anywhere; }
+#all-payments { margin-top: .8rem; }
+
+aside { grid-area: 1 / 2 / span 2; display: grid; gap: 2.6rem; align-content: start; padding-top: .47rem; }
+aside p { margin-top: .5rem; color: var(--soft); }
+code { display: block; font: inherit; font-weight: 600; color: var(--ink); }
+
+#note { position: fixed; left: var(--edge); bottom: 24px; z-index: 1; max-width: calc(100vw - 2 * var(--edge)); padding: .85rem 1.3rem; border-radius: 11px; background: var(--ink); color: var(--bg); font-weight: 500; overflow-wrap: anywhere; }
+
+dialog { margin: auto; width: min(25rem, calc(100vw - 40px)); padding: 1.6rem; border: 0; border-radius: 16px; background: var(--bg); color: var(--ink); }
+dialog::backdrop { background: rgb(13 34 66 / .55); }
+dialog h2 { margin-bottom: 1.1rem; }
+
+/* No account to show: nothing below the sky is of any use. */
+body:is([data-state='loading'], [data-state='closed']) main { display: none; }
+
+/* In rem, so that whoever has set larger letters gets the layout that has room for them. */
+@media (max-width: 67.5rem) {
+  main { grid-template: none / minmax(0, 1fr); }
+  aside { grid-area: auto; grid-template-columns: repeat(auto-fit, minmax(min(15.5rem, 100%), 1fr)); }
+}
+@media (max-width: 53.75rem) {
+  :root { --edge: 20px; --wire: max(100vw, 1100px); }
+  .top { position: relative; inset: auto; padding: 22px 20px 0; }
+  .sum { padding: 1rem 20px 0; }
+  .sum p { font-size: 1.08rem; }
+  :is(#requests, #unfinished) li { flex-direction: column; align-items: flex-start; padding: 1.2rem; }
+  #services li { display: flex; flex-wrap: wrap; justify-content: space-between; row-gap: .5rem; }
+  #services li > :first-child { flex: 1 0 100%; }
+  #services .actions { flex-wrap: wrap; }
+  .left { font-size: 1.4rem; text-align: left; }
+  .fields, .line { grid-template-columns: minmax(0, 1fr); }
+  #approve { padding: 1.2rem; }
+}
+@media (max-width: 28.75rem) {
+  button { white-space: normal; }
+  .top { font-size: .9rem; }
+  .logo { font-size: 1.35rem; }
+  h1 { font-size: min(9.4vw, 2.3rem); }
+  .head { flex-direction: column; align-items: flex-start; }
+}

@@ -1,0 +1,1842 @@
+{
+  "network": "testnet",
+  "startedAt": "2026-12-27T21:55:52.426Z",
+  "endedAt": "2026-12-27T22:25:26.125Z",
+  "price": "0.1",
+  "seller": "GBDVPPF6YTRXQJRF6KD5XD3A3NOYJ2UFHSRYLUAGCL74X5NFJKBNPFQV",
+  "seconds": 9,
+  "results": [
+    {
+      "what": "The official x402 client with an ordinary account",
+      "account": "GABHDIICOCFWPT7ATSHALDDRJ7OUMGEK5SXXQRTBWV53LIXWIMO2DE6F",
+      "link": "https://stellar.expert/explorer/testnet/account/GABHDIICOCFWPT7ATSHALDDRJ7OUMGEK5SXXQRTBWV53LIXWIMO2DE6F",
+      "had": "10000",
+      "left": "9982.1",
+      "crashes": [
+        {
+          "after": 0.065,
+          "starts": 2,
+          "paid": [
+            "17e5309fbd93f6b4fc6f4aefc93fa62040f0545a4a7987eb78c1015837696253"
+          ]
+        },
+        {
+          "after": 0.16,
+          "starts": 2,
+          "paid": [
+            "0eef70740874ce7fefac037b0da7de9ca2782bbe4f966c73fcfbafe71ebb8079"
+          ]
+        },
+        {
+          "after": 0.241,
+          "starts": 2,
+          "paid": [
+            "2f6e47dbad826cb92fdc3b2efc31c55da2877850b68544eefa51508f0d70ec26"
+          ]
+        },
+        {
+          "after": 0.34,
+          "starts": 2,
+          "paid": [
+            "ec3f664ee4cee0c70f6ffc4bc0e5545786ec52156bd4cf2b8592ce178149319b"
+          ]
+        },
+        {
+          "after": 0.429,
+          "starts": 2,
+          "paid": [
+            "3a64debffbf5aed85e25d82b9a69dd1b8e43a9ad5aa1f445316000b892fe0db3"
+          ]
+        },
+        {
+          "after": 0.525,
+          "starts": 2,
+          "paid": [
+            "95880ffc5f5ae44948597e261e13f54e9e0560b15776c8c234d43b0a18023aa5"
+          ]
+        },
+        {
+          "after": 0.606,
+          "starts": 2,
+          "paid": [
+            "5ef80d46e63b48dccfd1d46091e575697e92d8b70a8db919361aaf51ff94bf47"
+          ]
+        },
+        {
+          "after": 0.706,
+          "starts": 2,
+          "paid": [
+            "2886f2843eb9f8aab43ca4e967a59af70c3e9fd9770686a58edaed702183a3aa"
+          ]
+        },
+        {
+          "after": 0.792,
+          "starts": 2,
+          "paid": [
+            "d459c067e56fb1e91c732f5e9aa0cc42e2f442240dbfac1231f5e5f2c8623406"
+          ]
+        },
+        {
+          "after": 0.878,
+          "starts": 2,
+          "paid": [
+            "adb16770f5ad2895a6ee324f59760b8a294ebff608c54cf369cd725a47f09e1f"
+          ]
+        },
+        {
+          "after": 0.968,
+          "starts": 2,
+          "paid": [
+            "ee0c2b8f36562efb254456105df93435367aee91b2578526d4596f360e04495c"
+          ]
+        },
+        {
+          "after": 1.069,
+          "starts": 2,
+          "paid": [
+            "160aec1128296baf57825196d34e07cc3c94b9644e1dad6ad618b24c3517b9e5"
+          ]
+        },
+        {
+          "after": 1.151,
+          "starts": 2,
+          "paid": [
+            "b999b404d2cee882625cd6cb87a6ca2d836f8289a6a08a83687acd955cfe1773"
+          ]
+        },
+        {
+          "after": 1.245,
+          "starts": 2,
+          "paid": [
+            "94b52078022341b24500d5ccab246d393ddf8ab8ffef5c6df6e7333a0d70a115"
+          ]
+        },
+        {
+          "after": 1.338,
+          "starts": 2,
+          "paid": [
+            "27c985cee30900e303d75b564fdbb93cac1a8879a8afda4c01b45550c4ae7d8e"
+          ]
+        },
+        {
+          "after": 1.417,
+          "starts": 2,
+          "paid": [
+            "57c5c2c9b6435c53d6cbeb906c51a70d3d1f791695717c1f8be0b5d01fcedbcc"
+          ]
+        },
+        {
+          "after": 1.511,
+          "starts": 2,
+          "paid": [
+            "7ceafccf6a2ac28e947320107f5fd6d01cd7e63e7b869e393b7f056b7378c2f9"
+          ]
+        },
+        {
+          "after": 1.604,
+          "starts": 2,
+          "paid": [
+            "38ceb976b8c928112564a28a2dc30c128f05e77f97e86b10dc39a62270f4e8ae"
+          ]
+        },
+        {
+          "after": 1.691,
+          "starts": 2,
+          "paid": [
+            "f30bf063c44fd83262ebb4fe38125dc0a3816ff00f2ef159472b47d30317ae37"
+          ]
+        },
+        {
+          "after": 1.783,
+          "starts": 2,
+          "paid": [
+            "c8e98663bfb1a855ee3519445a7274fa931953683402d42c2d0d80c1bb299526"
+          ]
+        },
+        {
+          "after": 1.869,
+          "starts": 2,
+          "paid": [
+            "3f679e51eb505beaef8391d75fcf17ca30a92d3101950c2cfd93b652e5974a1b"
+          ]
+        },
+        {
+          "after": 1.97,
+          "starts": 2,
+          "paid": [
+            "8f82a20ba087354262834bbda8eb790882824612fdd9a713b53d73b56aa9f926"
+          ]
+        },
+        {
+          "after": 2.053,
+          "starts": 2,
+          "paid": [
+            "519739b96a720162fd25934d09a248e925feb5c59d6d428327ecda5ae635d3ec",
+            "87dd3b2e1588d22a675bc2c9d29518bee7df810b3243fa3baa8407a3f0a1e497"
+          ]
+        },
+        {
+          "after": 2.137,
+          "starts": 2,
+          "paid": [
+            "8125ffd6907f495244ee0632cf95cacdf60faa2f934789724cf7e7ed40cf3165",
+            "0cd442964909ee8cffb4a5d9a6a0f4fa62c20529c61c162d1bd0be6aced1fefa"
+          ]
+        },
+        {
+          "after": 2.236,
+          "starts": 2,
+          "paid": [
+            "c7cf9c4f1f8f390502d1c00da9abde7ceb59f93737abb5fea3a6a7b5f5e0b6c3",
+            "72ca00a30c44fb57f5cc0f2367297c3c29a8105621fe9e6493e84288967bd063"
+          ]
+        },
+        {
+          "after": 2.326,
+          "starts": 2,
+          "paid": [
+            "6da65dbed901990b779b601b24d331032cab9bd893db808b6686b8b81166c421"
+          ]
+        },
+        {
+          "after": 2.421,
+          "starts": 2,
+          "paid": [
+            "8a60f29bcbb50139dcb17cb3a1489e645672a3d6976246e49bdd128da1ebe222",
+            "e7768c9cf6abfb397f2ae96410934fe2d637cacd977342442d20f8f57aa9d04c"
+          ]
+        },
+        {
+          "after": 2.513,
+          "starts": 2,
+          "paid": [
+            "f1c2f8b952394ed50842579b8f8ea6eb4f6ff71de7dcbfd5c53f02ee61e3af04",
+            "6b0c79df89cc37308cd013f96c37dd4fbc58c3b4339c9a9a69b3b893d2b9af65"
+          ]
+        },
+        {
+          "after": 2.59,
+          "starts": 2,
+          "paid": [
+            "62a73335b1efda569f5aa9a6fa902884f2d9fd67284ddf454c91929a172fb188",
+            "ec8e6b28347203486593f69036b64733ccff540d157c4c78fd7e00f31305eda4"
+          ]
+        },
+        {
+          "after": 2.682,
+          "starts": 2,
+          "paid": [
+            "e39763126555ae2fad94f6109cad614a64bf45c92622ef566583b78b2c5704f6",
+            "4612905f4aeb6bee5821ac13d2c31f90fdc0ba3324fe78a5798e155f09eaed20"
+          ]
+        },
+        {
+          "after": 2.772,
+          "starts": 2,
+          "paid": [
+            "ef692279d03e622cbd58451a7831a80148e5a7620e3a366dfb211af20d6ec207",
+            "d3ba90c1e2a1b4529a203d00bdc387bb70cc4f44f0443b6ea6432f11cf1b6706"
+          ]
+        },
+        {
+          "after": 2.863,
+          "starts": 2,
+          "paid": [
+            "857b5155cef5422c6ba055cbafef40ad7198bdd98c99b684af7754b83db04c30",
+            "fe5fb871a986fe71d14a4af6060e7431abb847c29ee9c0a7aeca8e0e273533b2"
+          ]
+        },
+        {
+          "after": 2.958,
+          "starts": 2,
+          "paid": [
+            "83a04f74fd476d80ec9eae9f2afbd3606021c90054558e57a9dbbf6cd15afc43",
+            "01ad5f979e2a49c549ae33b9470d4e489a0f47f5f829859911ef95b31536ab6b"
+          ]
+        },
+        {
+          "after": 3.036,
+          "starts": 2,
+          "paid": [
+            "c85b6c070540d1639d27950e40e0c9c2769a5055aef680402dc03e385c9cafbe",
+            "354160f934c98ffac95e71a53a47b2852e39f13f0c2b37f4d2ce29c54e065262"
+          ]
+        },
+        {
+          "after": 3.138,
+          "starts": 2,
+          "paid": [
+            "a8d7be3aec711e4a24db3ff45e71faa00aed4b2abb7ba874aa9405f8188f29e4",
+            "8fb79b8eb4040c18b561e639d1fd8b77c4b9df17721b7f1facecc430605d9072"
+          ]
+        },
+        {
+          "after": 3.225,
+          "starts": 2,
+          "paid": [
+            "1b2dd79e583f28163d56a31eec0f247c23ea73c14b20d496b02b105521ec6da3",
+            "4f46ea7ffdaac762fec2fe04ffdcea9e740d7344e183d5f716083a5aeb2decff"
+          ]
+        },
+        {
+          "after": 3.307,
+          "starts": 2,
+          "paid": [
+            "6fda6639a8008aab8b88acb31cfcfab3294828501f86ed06149432e840d79be5",
+            "ea67af5fb5a440bb5b7f0d4f0effcbd205d66bf400ed106f06415cb3f99b612a"
+          ]
+        },
+        {
+          "after": 3.396,
+          "starts": 2,
+          "paid": [
+            "32c268bb6e98d372b8c0b2d9a578e86342697422b5ce9c6087eac88d09f36e0b",
+            "25b5268fd1642aa77e1ba3729bbcd007f09139ed79b8730a90576ae30e8a0846"
+          ]
+        },
+        {
+          "after": 3.487,
+          "starts": 2,
+          "paid": [
+            "2f1a482b6369bbedd96717a44bef85b6df8391ae1406e2bfe27a73a5829ae0e0",
+            "fb3d64b436cba68e7b82770736b9afb2c5db90863cb820a63f558ae9769860e6"
+          ]
+        },
+        {
+          "after": 3.579,
+          "starts": 2,
+          "paid": [
+            "5dbe63a64eaa8d2d9b67e1d00ad9080956935687e3d2d0eced628b982fab7881",
+            "0dde5aebb1670786e068f31abb81b76fe2043d0090b15916eea9ace6356cf6ee"
+          ]
+        },
+        {
+          "after": 3.668,
+          "starts": 2,
+          "paid": [
+            "3c6d6372e44693a548dc21e39ba1b14aa334094b523deebe7ff0a5b7361cff3b",
+            "3aabdf01789566e96a1784998d671cb4d34ead97c8e015eaf10e53538b7411ab"
+          ]
+        },
+        {
+          "after": 3.764,
+          "starts": 2,
+          "paid": [
+            "1d9a3b5af46b002136e57c2bd7cb3cb75ab29e7ef9ed77f2fc8851e8be03f494",
+            "b669286d1c011b45b0e7a434c6994855e38d74237bbef4fa73dea8cb21ce40ea"
+          ]
+        },
+        {
+          "after": 3.849,
+          "starts": 2,
+          "paid": [
+            "b84c85abcd89baa095f293c581f038e8b7805cf2b9676b8cdc8616d92bc9e3c1",
+            "6bf948d164b5221216fdbcef668f3125ceafb583f0c830f0c0535ee11975a647"
+          ]
+        },
+        {
+          "after": 3.937,
+          "starts": 2,
+          "paid": [
+            "ed96907d473c91f45a1d847ea277d83c71f97a27297a945a531be43bfe2d7228",
+            "279e6447b9366bb831ae6bf1a95a896dfdf63814ff118762a9c7f9809634bcab"
+          ]
+        },
+        {
+          "after": 4.038,
+          "starts": 2,
+          "paid": [
+            "8dcc1b0e16c2fd0bf948ce0d13de7f8150ad904dde8b4e7b4c3d9d01724269e5",
+            "c53048ffa519730a566212204348acf7a492d123b387796fc549b67d83e8c935"
+          ]
+        },
+        {
+          "after": 4.126,
+          "starts": 2,
+          "paid": [
+            "0cdfba5eb49d15e6238dfffcd781209b39af57feba196ee009cd1d43730b0677",
+            "bae6be3acb64345f05b163e69653cc838b246f578c5f644e9a9873d95b7604f5"
+          ]
+        },
+        {
+          "after": 4.215,
+          "starts": 2,
+          "paid": [
+            "286c23c3d0e174352449a3353b489d6166e4b89175a367224e2fa3476e1220b9",
+            "7def699e03557318b2400cc319031215365c774edd03df8ec6139f6557cd7da3"
+          ]
+        },
+        {
+          "after": 4.294,
+          "starts": 2,
+          "paid": [
+            "aca730a7e4fb82ce9551940a33729dc3debeaf9247d8f60ded01e16c1ed2f953",
+            "34875c13840647054081c3d87c2e6211b18916f8ecc846bf536423808585ed93"
+          ]
+        },
+        {
+          "after": 4.394,
+          "starts": 2,
+          "paid": [
+            "a76c9d3addc60bf894841bc91f295174b0280e420e831913dd6a91237238f103",
+            "9364ff4fdba790723dc2ef761bc974dab99c992920162379311f86458b55dfa7"
+          ]
+        },
+        {
+          "after": 4.489,
+          "starts": 2,
+          "paid": [
+            "7800426933db228537cb4c1dfd33be0cd02e8908593f3c4a4702947b3634e3db",
+            "cfecd7fe0fe5c2566479c1dda0fbb0b4e886e7ebe0fcb7f30e93868a5830d27d"
+          ]
+        },
+        {
+          "after": 4.567,
+          "starts": 2,
+          "paid": [
+            "228b9e1dcc78fd3823cb74a6b07b730413993ef512c3081c67e17b18d2156353",
+            "f1d2f298122434b4779ae5db1894f88f7f9be25177de5703f0b7bb76e4b18ce9"
+          ]
+        },
+        {
+          "after": 4.668,
+          "starts": 2,
+          "paid": [
+            "5412bbc3352e393e4c48e475793f7ba048fe266b3819cb698b5bc386c760a29e",
+            "f67e289a8f576aaf31669557906ffcdcba15a1213c8dcb623316d6e7ee1cb312"
+          ]
+        },
+        {
+          "after": 4.761,
+          "starts": 2,
+          "paid": [
+            "8f3e14339db0cdef10a4dad54f063625391265d30553e25fd359bae0dfafc8ab",
+            "71ccc7b9d9b821b6cfd44d79e6deeb475cbf2cd0543c3863a12f0eb7728c20a7"
+          ]
+        },
+        {
+          "after": 4.849,
+          "starts": 2,
+          "paid": [
+            "7b0729b821a29e3257ae062af420dc4fadaf7075a0e4defaa0274a0f541dbebc",
+            "756a031574c6e788ec6e139455c779679caacc6131c51b961d6f2650905af937"
+          ]
+        },
+        {
+          "after": 4.925,
+          "starts": 2,
+          "paid": [
+            "da5de47f610a12ce162c43855398b8c080703ffe09f734016e35f316d84696cb",
+            "23f489828d23ed73e6feb85066676c58547825cf17f00331584184d6231cf3c5"
+          ]
+        },
+        {
+          "after": 5.028,
+          "starts": 2,
+          "paid": [
+            "e75a20d892de886b945cc48be5deb866ea6a01828ab5393b54a60cd813f68856",
+            "7f9ddca9608ade7f9c9bf4b469ee4f46cc3c04ace22b6601df58db95c7f2542a"
+          ]
+        },
+        {
+          "after": 5.112,
+          "starts": 2,
+          "paid": [
+            "3dd9d1ce97fd8dabcfaf7414e75c5c091a8a8af9de0029ebb9f215c248451604",
+            "1b12755c0e9a1ad988effb13fc88d3f7aca2bd879cfd478dc35ef451d39fa481"
+          ]
+        },
+        {
+          "after": 5.213,
+          "starts": 2,
+          "paid": [
+            "6df69a8ca9f4fdf83617740998081aca3fcf2ec24d5b3ddcc5e5d17ad9162529",
+            "faba8d2a38a001b4730abccf7ddb8a5b2853b9c66007dcbba2e6bc09298d1fdc"
+          ]
+        },
+        {
+          "after": 5.293,
+          "starts": 2,
+          "paid": [
+            "7fdb7837e85610ea6bfd7f45a1d911c8c382fa9a5f67261cf6a360929bb7cb46",
+            "547069903dfe8b3181ff000d9bd2d0e110f15f2fe5d96bd57801ee2ffda30353"
+          ]
+        },
+        {
+          "after": 5.384,
+          "starts": 2,
+          "paid": [
+            "7e1b2a97e8e01fb9aafc972726d8e39ae8a2813db69a038a615f1f8e60027e5c",
+            "0c1a7a3a17be8b7be12984dbcd0d8ec44c79edc553aa4eb1d334b46619a18d37"
+          ]
+        },
+        {
+          "after": 5.47,
+          "starts": 2,
+          "paid": [
+            "63da6b854aad5c5924e8cc85bbe1cb4021b73896dd7d8e7a069eaa3619f88281",
+            "609816db225142b41cf9136b20c9ffd997a98a2b5a610d5e00ebdfa26690929d"
+          ]
+        },
+        {
+          "after": 5.56,
+          "starts": 2,
+          "paid": [
+            "4d419e114f295de16ae205ef2d2a8b4e5a8cc6edc9e34187ce2239902ef2e9d0",
+            "4ccd3b17bc9c36e2780f76ce429923e08649eb3016535273808083b24b83c395"
+          ]
+        },
+        {
+          "after": 5.65,
+          "starts": 2,
+          "paid": [
+            "d87fd16b824ca745d9c66e490cca112e472aa46ba180b0272eb13bd6387b8937",
+            "783513d27a2d9c6f85b1b53dcba6d1c66c7f399d63759a378f499bd266915298"
+          ]
+        },
+        {
+          "after": 5.737,
+          "starts": 2,
+          "paid": [
+            "3bfa686a5c4711f797ae39f703a3753317a7817864e8421ad5062f9f49e09497"
+          ]
+        },
+        {
+          "after": 5.831,
+          "starts": 2,
+          "paid": [
+            "ee5b19aea8fe38de99134c5bec619c92e6ee0d280ad06805a3532d65f7a55c46"
+          ]
+        },
+        {
+          "after": 5.936,
+          "starts": 2,
+          "paid": [
+            "acee415b3899d13d023fb62b9782993d796915f0a5bb75790f4cb24c32a71dd7",
+            "3c027f41c7301b8a5fa5d8c609407357b77870ada46368cc3f5315176bc83d7b"
+          ]
+        },
+        {
+          "after": 6.007,
+          "starts": 2,
+          "paid": [
+            "b36cb0385128afe9bcf81f4425225c0110c8796896480eab989618936ceb58b3",
+            "5c677965ca81f2f1563a5842f36fd9058ae1447f9f3fd7cf7d0616a8db6ea14b"
+          ]
+        },
+        {
+          "after": 6.1,
+          "starts": 2,
+          "paid": [
+            "d755298787ae6f5cdc64b0c21bca59a1cc167debaad8c39e14e655e67e1a5174",
+            "6fb99b8322ae122f07cb925a189fa62e82393601caee1090690e9c0534de8077"
+          ]
+        },
+        {
+          "after": 6.19,
+          "starts": 2,
+          "paid": [
+            "e041de4c0ced8920fdcdc1b89a696c8d2937fcf70db29b571fc44d230993ffc9",
+            "14bae30fa1d977fba42da5855bf157f7fbb190e347936a7c7ce03299b5835cf8"
+          ]
+        },
+        {
+          "after": 6.282,
+          "starts": 2,
+          "paid": [
+            "bcb8b72b584f78861084d9e8b7f1a45f133c91d8e289f8b94b48aa93a12da852",
+            "f2f54c085ed2b57b1d2d48618451fd174d64418a90a7f5b4332d6846ff2c0924"
+          ]
+        },
+        {
+          "after": 6.378,
+          "starts": 2,
+          "paid": [
+            "3728e3e728e72bab31905b577993de8612a600a2923834277485b7719fe78ad8",
+            "b09c94fa0fac9f4c49ed3677bd08a80ee3b182f29a36ca251ba4e75e5c6ef868"
+          ]
+        },
+        {
+          "after": 6.464,
+          "starts": 2,
+          "paid": [
+            "d088cfed8c08ce363d448ff02a8419a0c54ac2c8b72f1bb76aee5a3c6263e993",
+            "37e5ec0f0647c890d11bf33dd8b08310f99b0934a307c7969258049654d3aa22"
+          ]
+        },
+        {
+          "after": 6.552,
+          "starts": 2,
+          "paid": [
+            "1a22ba7e80eaaae3b233637921c7e7fa6abd9196a1d080355d417d67295797b6",
+            "28a3b56c80eb4a8c499b0e74eea744f7bccd2b8030f9c1abfde24ce67401bcfb"
+          ]
+        },
+        {
+          "after": 6.645,
+          "starts": 2,
+          "paid": [
+            "fb7cfac21df84e3c3495b487fc04dec27fa63e00c5a576796a222434414954c3",
+            "e57507ae3f41d173f3dd80cbf14297cfdaee8aee98b0fcc51b0d523c15a54cc0"
+          ]
+        },
+        {
+          "after": 6.728,
+          "starts": 2,
+          "paid": [
+            "140ae6f96e0f08e39941fdbcf31aa4a8b2334f0fad5b7b2ae8bd328a52b42c39",
+            "0f7d28e2cd284308da252972919c34e5927e6a6e7e9dd219e13d92b1190554d3"
+          ]
+        },
+        {
+          "after": 6.823,
+          "starts": 2,
+          "paid": [
+            "885735dffdb588726e8f554972d8c0d610de700db4372aab8b460ba5bbe09e28",
+            "c6440a7ab0890497580e968c0ea3b72c1095e1fb011818e608acac3136d901d5"
+          ]
+        },
+        {
+          "after": 6.914,
+          "starts": 2,
+          "paid": [
+            "bfb4902e3f77a8edd715ee67ba0637697f9e724177127adeb43fca00b5ec066e",
+            "88ff12c5a465914c8bf309dc2c60b7326bc6cee335329f6f64a8d3bf27c62adc"
+          ]
+        },
+        {
+          "after": 6.999,
+          "starts": 2,
+          "paid": [
+            "26ba424694a25d7545857f360825a6afde5c89b8e924ba4f5dc077aa0f4cc67f",
+            "904f914056b1f786226a23293de98b08e249a3dc5a69e3b2bf9eadbff322ee6e"
+          ]
+        },
+        {
+          "after": 7.101,
+          "starts": 2,
+          "paid": [
+            "cb3c27a626bbcd79f2557f7c81c7e2a4d29a8cb5dc7c7d13ca70c4fbfe935daa"
+          ]
+        },
+        {
+          "after": 7.186,
+          "starts": 2,
+          "paid": [
+            "7af48f6970e1347d28a3071fb4d9ccb3fc9a1ddf219808ce0635e6eb0dcd9153",
+            "33cc790dfb99822873bf6ae18630393b8234fd39ac371e9d464785d9a7224ac2"
+          ]
+        },
+        {
+          "after": 7.272,
+          "starts": 2,
+          "paid": [
+            "db40047faa49b6a44c926f8d9cd295823c7cb959913ba0a7017f86d9a94a29d0",
+            "81e9fd345001ee5ba10bd3887102304256726f9e1433e0ae1258a235c786c547"
+          ]
+        },
+        {
+          "after": 7.361,
+          "starts": 2,
+          "paid": [
+            "0db3600ad74d2095bc5d5068e7ac5c2ac529ea5586d176971433313c7493bba9",
+            "e1173afc0914519a2481534f7f2d5491112dc8a7c8ea97c0b229ceb0f6ceeac3"
+          ]
+        },
+        {
+          "after": 7.449,
+          "starts": 2,
+          "paid": [
+            "557d2254aef9a59d1c3eb77ad87a9a005d1aecd516cca08181235ffb324b0b90",
+            "24482ad1819ebf2a32b7dff89b924263069a33c30e02cb2fe83bf5104d2ce784"
+          ]
+        },
+        {
+          "after": 7.548,
+          "starts": 2,
+          "paid": [
+            "1c56f8019ad6f49817b738974a877f6aa34ad7c84524fe5ac6cb4ce71fbe803c",
+            "e46da1032b2d9602ea1536b850a696719e3ca2454733911227331d0f22683970"
+          ]
+        },
+        {
+          "after": 7.646,
+          "starts": 2,
+          "paid": [
+            "e044887113acc05230e4a172529586cf5aef4070897c5f2ca5b932874a925904",
+            "8ec3471698272578e613f1e8f6b7799eea73562958eae4877d8bd2010096f7b9"
+          ]
+        },
+        {
+          "after": 7.77,
+          "starts": 2,
+          "paid": [
+            "e859e7cb97910a6f80ed8c9fd7be7c774afe40719ea1461648a0b6747d797322",
+            "e4fafc4c08743550b2fcee7d40ba701cf8e2ae3cc5d337451003103e5e59dc46"
+          ]
+        },
+        {
+          "after": 7.827,
+          "starts": 2,
+          "paid": [
+            "21614f95d9d6bbf00e2ec1e02e7bf375b3bda7851565bb1ce87ea768f2c5d6ce",
+            "fc03381311d1e6ee87e441ff308d6d3d9d4df9f8d947a86e5ad9d636507802e0"
+          ]
+        },
+        {
+          "after": 7.909,
+          "starts": 2,
+          "paid": [
+            "ece9c277f4c64cb29bd61df3bf3470add0778191ca92818cff741acdf82d4795",
+            "586bf7db38e277f89ca18da8563e41b75841e1c313c15bb7b2ae3dee42f21bd6"
+          ]
+        },
+        {
+          "after": 7.997,
+          "starts": 2,
+          "paid": [
+            "be6d9ab0770add0c141121253f663c948141fc0fdc594aafdf0710474582ab8e",
+            "31a5f4aecb68050a4d892c6f4c51e53d30703aa92a97ebbc1d48c9ea08b1e1a3"
+          ]
+        },
+        {
+          "after": 8.077,
+          "starts": 2,
+          "paid": [
+            "1798f482f6087066928b644b68bee19c826eeec9476d5641e00209f68702aec2",
+            "02a4f3916c68589375ab3172b8f3c38902a36233283084e82973ab641137697c"
+          ]
+        },
+        {
+          "after": 8.174,
+          "starts": 2,
+          "paid": [
+            "83c89c99075374e417271347cfbf1673c7a8744741ddefeaca2a470f00385209",
+            "f24f1a33d31554d093fdab18cdd5f391df1056ff7bee17ffe3c89f512ddc88dc"
+          ]
+        },
+        {
+          "after": 8.266,
+          "starts": 2,
+          "paid": [
+            "37c5272ee849bbdb541f63e7a5073c6b66db7abfbe3626b7f231a4834bec8bcd",
+            "b21c5bd7fa1cb52147072eb06ed676bf34ae212c5a72a0f07b1b72f05c6f338e"
+          ]
+        },
+        {
+          "after": 8.351,
+          "starts": 2,
+          "paid": [
+            "c5167c3aea9cdcc5f13dedc72368dee9fa027cc63052b00a417c76d33dcf423f",
+            "d76f352e9a18f04781b79de8afc18084c2b5d69e0cf091807afe3b6699b2304f"
+          ]
+        },
+        {
+          "after": 8.45,
+          "starts": 2,
+          "paid": [
+            "c6ca0e404fdf40e98aaaf69d9958b13da8ae9cc9d0227f385e2b7fbc23ef96d7",
+            "77d138d6fb181989b52c08c1c19fdbd4b4cea3e55e2a2c14e560d8a452bab376"
+          ]
+        },
+        {
+          "after": 8.535,
+          "starts": 2,
+          "paid": [
+            "6b473864ef6a4f928d716106744e0d019f55c18d4eee5567779d8915a08395a7",
+            "a01e8935bd890e366244548fd3ce9fa580a736e4e2e1955340bdf37e68659237"
+          ]
+        },
+        {
+          "after": 8.629,
+          "starts": 2,
+          "paid": [
+            "a8590dccc3190fe59cbe8c51b82e5b48589c0f5ea93d3e9ee332e9b2842ea8d8",
+            "739dab9b093789c4ba7af45e5beb7a9b59bef1dd29066e924bce501a20173d65"
+          ]
+        },
+        {
+          "after": 8.718,
+          "starts": 2,
+          "paid": [
+            "ac099f011e20922929dd52a553ab19a5237f1bc9de071cb17cf7133cfa848523",
+            "f54e7a3d4b67fcb5fb6772861204130502c6483adc09b342f92d5db8049804e6"
+          ]
+        },
+        {
+          "after": 8.798,
+          "starts": 2,
+          "paid": [
+            "754bc0e2fa02e0b984c5b622bf8ffc3a96ecd7fe7a1ea20c9c314ae99fee7972",
+            "1ca4fdaf2c4a201a1fc1d261b7a61a27aa5c3dbc5075c60c1bf51db462b659ec"
+          ]
+        },
+        {
+          "after": 8.888,
+          "starts": 2,
+          "paid": [
+            "1cb06475c75da028d047735d0071db4db56b5bea97ab6b7c1ffb26da21064d21",
+            "cfb1d59dd1f5a92843129f783a140d6371cd96b695d2b8ccb1095367a26bb1ad"
+          ]
+        },
+        {
+          "after": 8.978,
+          "starts": 2,
+          "paid": [
+            "3a8dbb7b3cd8c673d9af2dc6f3d7cfe5be3326ff1fcbd3b3dac44a244b7b6bba",
+            "30b1596cc62f317489a02daa8661cafa17a9b68f50b504b4f104d8472c0325bf"
+          ]
+        }
+      ],
+      "over": [
+        {
+          "after": 5.012,
+          "starts": 1,
+          "paid": [
+            "ecdda1bac85cf8efe31447f45faae412f7552c78ea8538283878ce40a7e223fb"
+          ]
+        },
+        {
+          "after": 5.177,
+          "starts": 1,
+          "paid": [
+            "72011df4eed8091014ff35422c6eae399e221171ef58634ec741077222039f05"
+          ]
+        },
+        {
+          "after": 5.317,
+          "starts": 1,
+          "paid": [
+            "9c77d8898deb418f71a932705d872415e8beb216c7aa7996a91610299b39ca3d"
+          ]
+        },
+        {
+          "after": 5.567,
+          "starts": 1,
+          "paid": [
+            "840e7d77b813c19b315ad7d604d75ff1038237eee2b75942925780ff4a8d6937"
+          ]
+        },
+        {
+          "after": 5.154,
+          "starts": 1,
+          "paid": [
+            "91529c99a6229925b2f966d7521e924a7b09620e1b84e012a5047cc80474ebbf"
+          ]
+        }
+      ]
+    },
+    {
+      "what": "Quasar",
+      "account": "CCUTWR2QK5FRF7UTDPIGEGQT3764CNZ63NHXUBWLXDIC775CYNDEPXZG",
+      "link": "https://stellar.expert/explorer/testnet/contract/CCUTWR2QK5FRF7UTDPIGEGQT3764CNZ63NHXUBWLXDIC775CYNDEPXZG",
+      "had": "100",
+      "left": "85.7",
+      "crashes": [
+        {
+          "after": 0.062,
+          "starts": 2,
+          "paid": [
+            "dc97878f8c740fe7ce0330774c6875c9f49c660e3120e1fbac175c852e59a9d7"
+          ]
+        },
+        {
+          "after": 0.151,
+          "starts": 2,
+          "paid": [
+            "84e081f18d3561934f67b7bda06e934d3bfdd6e6a43ae65f0af5fe2677b23c50"
+          ]
+        },
+        {
+          "after": 0.255,
+          "starts": 2,
+          "paid": [
+            "3b80319c6bebe3440ba5358e30a7a304cef129bb0e108caef7e07af161c8dc46"
+          ]
+        },
+        {
+          "after": 0.336,
+          "starts": 2,
+          "paid": [
+            "30be992423c073ec08cf85610b74f96a03bbc888602cebca1529e08441503050"
+          ]
+        },
+        {
+          "after": 0.431,
+          "starts": 2,
+          "paid": [
+            "1961342e82f91de64198c14175a44545c26c32bb4df766b11d174bcfa5af791d"
+          ]
+        },
+        {
+          "after": 0.525,
+          "starts": 2,
+          "paid": [
+            "bdeefa740e3c0f212660336aed5072ce34478344c025161a9b99ad8e972cfe64"
+          ]
+        },
+        {
+          "after": 0.608,
+          "starts": 2,
+          "paid": [
+            "2615a33d518a18bf00d0f146b21ff1abad0c0b921bdcab9361297b9a1b4ede0c"
+          ]
+        },
+        {
+          "after": 0.706,
+          "starts": 2,
+          "paid": [
+            "d795ddc27ac615bf964d1db3d234d4c19e7b2de3bf7597c3cb7f2115113b43a1"
+          ]
+        },
+        {
+          "after": 0.791,
+          "starts": 2,
+          "paid": [
+            "b2dcb271f0e77c3572b8cc1a83b74cebfdfc985cc6e85a163fb7c7945295e979"
+          ]
+        },
+        {
+          "after": 0.889,
+          "starts": 2,
+          "paid": [
+            "e296f7698efe0e78aa116903fc67c0f46a7dad9673372a6a58f6ee344ee23ff9"
+          ]
+        },
+        {
+          "after": 0.982,
+          "starts": 2,
+          "paid": [
+            "c8dba900100061a4ee6485ce0385423bc01e638cc455429a7e50061f4e87d634"
+          ]
+        },
+        {
+          "after": 1.059,
+          "starts": 2,
+          "paid": [
+            "6c20ea176eb0011b1fe9db0e10a0e24c136f848c54bc6534885deb31652aba56"
+          ]
+        },
+        {
+          "after": 1.161,
+          "starts": 2,
+          "paid": [
+            "52b216e8387307325194554ec3488e597b96c410a6bfca89904e8a4eefab4e53"
+          ]
+        },
+        {
+          "after": 1.25,
+          "starts": 2,
+          "paid": [
+            "58366b41cd3a9c7627398c3538f1729108ef6c4b130aa287b483525aee0faadf"
+          ]
+        },
+        {
+          "after": 1.334,
+          "starts": 2,
+          "paid": [
+            "e9646911af1c4088dd2339ad6f6f1bc36499f0ed40b0df57778c3096f9588b9b"
+          ]
+        },
+        {
+          "after": 1.421,
+          "starts": 2,
+          "paid": [
+            "4fd0a9bac7c1da5f9b01cb75d2f96461743c071b6001daff757eb72a8c93dd83"
+          ]
+        },
+        {
+          "after": 1.509,
+          "starts": 2,
+          "paid": [
+            "fc91a005a0794501c5b04ed922e0ca61eb2c6e424efa30ea8795e70848aa094e"
+          ]
+        },
+        {
+          "after": 1.612,
+          "starts": 2,
+          "paid": [
+            "d03e2cbcceba4f285eb6e6d1b32ec3e615044438cb9694c0da74fc19fb24e676"
+          ]
+        },
+        {
+          "after": 1.702,
+          "starts": 2,
+          "paid": [
+            "8063fddb0bd2140548bc89c94af8bf619860c3a19054d4ad0d7f50fb6185d178"
+          ]
+        },
+        {
+          "after": 1.79,
+          "starts": 2,
+          "paid": [
+            "16751f858d32629f2421100c85662bed333bb284cfe50745ce51a0f972a03340"
+          ]
+        },
+        {
+          "after": 1.871,
+          "starts": 2,
+          "paid": [
+            "90531dda66105a6b9f55d35dec69a41eab22b223a7ac8385eee9df3f45441fdb"
+          ]
+        },
+        {
+          "after": 1.964,
+          "starts": 2,
+          "paid": [
+            "c99c2a710619f545a1b2ed3db2009a85e3cc2f8bb3a2b8f608886815272ceebf"
+          ]
+        },
+        {
+          "after": 2.06,
+          "starts": 2,
+          "paid": [
+            "ec3d66c18f7b50470a778214b18052c296a7aee1e1a0fdd1018474008fe0553e"
+          ]
+        },
+        {
+          "after": 2.147,
+          "starts": 2,
+          "paid": [
+            "52a0c4a65042b5bbc49c62540a1e3af35cdf9d13d7b7ab2f97f7fe44e61c0872"
+          ]
+        },
+        {
+          "after": 2.234,
+          "starts": 2,
+          "paid": [
+            "8d8ab3273e259ae4059a11974c4d7ad45f01bbeb3eec808f5ceea6cb9a6619e6"
+          ]
+        },
+        {
+          "after": 2.323,
+          "starts": 2,
+          "paid": [
+            "d215bee0fecc718c54997627109c88b7f867680ef02bb4579805c063efd31c02"
+          ]
+        },
+        {
+          "after": 2.409,
+          "starts": 2,
+          "paid": [
+            "d3cda6d8352a23be933e18c4f779bedae419096ba9dc879ca563d6e596e1b9fe"
+          ]
+        },
+        {
+          "after": 2.508,
+          "starts": 2,
+          "paid": [
+            "1b2cde40fb03baad2da930f28a96268d7573784298731db17c657d616bccaacf"
+          ]
+        },
+        {
+          "after": 2.598,
+          "starts": 2,
+          "paid": [
+            "306f0c2b4e3c38fe2729c725fafc66d42383ee5f7bda6cb98cb72bca00680316"
+          ]
+        },
+        {
+          "after": 2.681,
+          "starts": 2,
+          "paid": [
+            "42d21b95e80f95a295ff39ce857c5b1e29b0c65c23a9dfc10c7960843f04e994"
+          ]
+        },
+        {
+          "after": 2.777,
+          "starts": 2,
+          "paid": [
+            "98b9562ab2c706599823885595ca90332b0ec4d6d6b9474cf584eb6168b928fc"
+          ]
+        },
+        {
+          "after": 2.86,
+          "starts": 2,
+          "paid": [
+            "2272865c9d0096f3f3c3e872092de7633458055df4835f64fa2bed0da722dee2"
+          ]
+        },
+        {
+          "after": 2.957,
+          "starts": 2,
+          "paid": [
+            "7b58ef8e33e30b1cb90ecb6de5967902e28400e7ba2be760df64b0ca995d704f"
+          ]
+        },
+        {
+          "after": 3.047,
+          "starts": 2,
+          "paid": [
+            "1eaceb1343323b3e64fd060e6819e3f02dd44cc88f53b195e929610bc36c27c8"
+          ]
+        },
+        {
+          "after": 3.133,
+          "starts": 2,
+          "paid": [
+            "a8f6fc4602630149d756f03451fb5f38d06eaf6157095de271c6bce79a64c6e7"
+          ]
+        },
+        {
+          "after": 3.229,
+          "starts": 2,
+          "paid": [
+            "3b81514086df6e69449f65c3d5eb2d28a7890ad68d67d01a9c2c391c51e5fe73"
+          ]
+        },
+        {
+          "after": 3.308,
+          "starts": 2,
+          "paid": [
+            "9c7fc032ffb093bb2fc96a732edfbac26d9102a3fd50e72b3679501100bf4198"
+          ]
+        },
+        {
+          "after": 3.406,
+          "starts": 2,
+          "paid": [
+            "66fcf72f3762faf05a4d60e36437b0bb9a2e2be879f2f7286932610f8edb560e"
+          ]
+        },
+        {
+          "after": 3.489,
+          "starts": 2,
+          "paid": [
+            "e9f5453b4e0e7a6518066058a7723bc242f180b330bcdf6084298e0b039080e1"
+          ]
+        },
+        {
+          "after": 3.594,
+          "starts": 2,
+          "paid": [
+            "dbf362de5b77d9e54af088d803d0ac8c6d2c47b0ad0568d9eaabc4b926717a65"
+          ]
+        },
+        {
+          "after": 3.678,
+          "starts": 2,
+          "paid": [
+            "6074be15fe838b574da35cad662625e03e878f5dda205a065e8fce63d4d612f2"
+          ]
+        },
+        {
+          "after": 3.757,
+          "starts": 2,
+          "paid": [
+            "ef201d8777cca402d956baad77fe075b1bfe63110c109079e38b396cac1ff0cf"
+          ]
+        },
+        {
+          "after": 3.851,
+          "starts": 2,
+          "paid": [
+            "e9dd9e008cddf10d7d8088ec08ed9fd91210b879d454c8d9c010af50a3c36b1f"
+          ]
+        },
+        {
+          "after": 3.945,
+          "starts": 2,
+          "paid": [
+            "969e6c9dc6e7d60f47382d0b10da3baeab68bb6fd267fabd366e83c4ab644fd2"
+          ]
+        },
+        {
+          "after": 4.029,
+          "starts": 2,
+          "paid": [
+            "739eae4aa9e926699907e2937f97d9f84bd58867a01f2c51d0151c6ea923cf2f"
+          ]
+        },
+        {
+          "after": 4.116,
+          "starts": 2,
+          "paid": [
+            "6517d7a5f7b4e0d56995cf0dcdfef3a164ba888a9865c277de6e9372c7503d16"
+          ]
+        },
+        {
+          "after": 4.211,
+          "starts": 2,
+          "paid": [
+            "c095393d1ab64e0810e8545cf4a9b34855c9add31c2ca9405b1523ea26df6867"
+          ]
+        },
+        {
+          "after": 4.299,
+          "starts": 2,
+          "paid": [
+            "4e93ccb6036633529e649cd09e689f8fba17a9361c07c9b890a798f9216d350a"
+          ]
+        },
+        {
+          "after": 4.388,
+          "starts": 2,
+          "paid": [
+            "4b24b1e3f7fec8c9452775fd6d6d9e14296910f8cd32267f71e99a14314fc88a"
+          ]
+        },
+        {
+          "after": 4.485,
+          "starts": 2,
+          "paid": [
+            "9772896eebfdc2dabab2e4c445c7fa7b70e5073d7978e56c8e803d042880c9c1"
+          ]
+        },
+        {
+          "after": 4.573,
+          "starts": 2,
+          "paid": [
+            "8c813e17cae96f04a76e41fce2ca18f66d052ad47b7850332ac4db29167b5f14"
+          ]
+        },
+        {
+          "after": 4.663,
+          "starts": 2,
+          "paid": [
+            "e52fbfc6bf8768ebc930e5fe7f20070b0d93e570eb06ec2e9ea31f7204973f03"
+          ]
+        },
+        {
+          "after": 4.756,
+          "starts": 2,
+          "paid": [
+            "3138429db8561c09e664a743f1cade86ec1562f2184fc3b2f49be668f1cb369e"
+          ]
+        },
+        {
+          "after": 4.845,
+          "starts": 2,
+          "paid": [
+            "62cfcc1871f5fa10ed71855c7275a1fc29724cc0e1170935716201a039773e67"
+          ]
+        },
+        {
+          "after": 4.942,
+          "starts": 2,
+          "paid": [
+            "6c9f7ce04b95a85939c70d9a1ad2d48ed21a33c5a71136ef0ce1d0eea5f27933"
+          ]
+        },
+        {
+          "after": 5.016,
+          "starts": 2,
+          "paid": [
+            "25721f4d94bc1b9f43f5592558761c955791e101ddbfdbb8a8d58c1bae88159d"
+          ]
+        },
+        {
+          "after": 5.112,
+          "starts": 2,
+          "paid": [
+            "2f6345b1bea1afd3c628773b9a8dc3bbc4e7be6c5b36ae01d74708ab8d09a597"
+          ]
+        },
+        {
+          "after": 5.207,
+          "starts": 2,
+          "paid": [
+            "3efa521ec297fdba1165e9633cec3eec5a4a93b012d5f8018d59464634fd4188"
+          ]
+        },
+        {
+          "after": 5.294,
+          "starts": 2,
+          "paid": [
+            "33093caa81899b3dc68813237c244826ba0383de7d8f2b439d702c6c205301e8"
+          ]
+        },
+        {
+          "after": 5.38,
+          "starts": 2,
+          "paid": [
+            "4cc3dc76de1f30e47ebff38c5bd258dbe6fa5776b7af96932fc95ef5c6f09a4a"
+          ]
+        },
+        {
+          "after": 5.479,
+          "starts": 2,
+          "paid": [
+            "a517451b9a294dad022e8535f0c33629153e5c2f57c1daaacdfac3d893654263"
+          ]
+        },
+        {
+          "after": 5.564,
+          "starts": 2,
+          "paid": [
+            "fbaadac50352cc06d2b2a4ab1dd756700854a14f59046b7b9434b6bfd11387ef"
+          ]
+        },
+        {
+          "after": 5.663,
+          "starts": 2,
+          "paid": [
+            "7698837e0d21811737062e1f246d5533bfb61ead1a20d78ff57ace0569e3d02b"
+          ]
+        },
+        {
+          "after": 5.748,
+          "starts": 2,
+          "paid": [
+            "09aeecada4492a15486b8caa756d2dd496c25d6551def848a1296f627ddcc2c5"
+          ]
+        },
+        {
+          "after": 5.828,
+          "starts": 2,
+          "paid": [
+            "22d80da1c429859fd58a383a0ff216c0d8875826f6924792017c007c31401283"
+          ]
+        },
+        {
+          "after": 5.926,
+          "starts": 2,
+          "paid": [
+            "8818da9b001753e1332faf8459076fc304019c68647b23f7ef81d462145ab2f7"
+          ]
+        },
+        {
+          "after": 6.022,
+          "starts": 2,
+          "paid": [
+            "e1f92a337917e84465518e36e41b46d44a0925982c3703db842d036713a7f3fa"
+          ]
+        },
+        {
+          "after": 6.107,
+          "starts": 2,
+          "paid": [
+            "e06895d6d2e86819a37cf26660de05900103cf07ba562d9409e24a6182b4a8c4"
+          ]
+        },
+        {
+          "after": 6.187,
+          "starts": 2,
+          "paid": [
+            "688ef24ca28bbb744ed1c871964e3d4defaff28034108589e1693a8f31544b94"
+          ]
+        },
+        {
+          "after": 6.279,
+          "starts": 2,
+          "paid": [
+            "c8d2e0360cff5ac1cad4289c4f774656fcfe7f1e87a466de7381f04e2e7f0426"
+          ]
+        },
+        {
+          "after": 6.372,
+          "starts": 2,
+          "paid": [
+            "2df716afa82d63d049a5253c0fced856f8d9e1af38f77c142629138df3b47a30"
+          ]
+        },
+        {
+          "after": 6.47,
+          "starts": 2,
+          "paid": [
+            "23bceb4197065b3984741b7fe7ca0229ac1911ae22405e7efdad6d6f85e6d81c"
+          ]
+        },
+        {
+          "after": 6.554,
+          "starts": 2,
+          "paid": [
+            "7a54f61779131daf03f8f1c87b84fffb21d62b50d1299fb0a28d631d2184274f"
+          ]
+        },
+        {
+          "after": 6.641,
+          "starts": 2,
+          "paid": [
+            "8dd151b2b375bfeb1672db1a2210b628506b3d8797e2d86164fa0b230f723065"
+          ]
+        },
+        {
+          "after": 6.73,
+          "starts": 2,
+          "paid": [
+            "472f2eaa3706fb693f37fc060399066f8a4532d97274d54d3cefcae20bcb8943"
+          ]
+        },
+        {
+          "after": 6.816,
+          "starts": 2,
+          "paid": [
+            "e877198e21ee0435d1cc46b15497a5c790b6950aa35e07698f1c50f7db2041a3"
+          ]
+        },
+        {
+          "after": 6.916,
+          "starts": 2,
+          "paid": [
+            "61df088a293294afd4fd4dad6b4236571ed66edfd14e971c645573e7f39fe223"
+          ]
+        },
+        {
+          "after": 7.01,
+          "starts": 2,
+          "paid": [
+            "7c94843f8c93ed45b13a9707d1c6f3136f202e1c2a2996abd94110c9b3c7aa2e"
+          ]
+        },
+        {
+          "after": 7.091,
+          "starts": 2,
+          "paid": [
+            "c58fd466c4f15bde130fbd3c75fe0b168cdb7902580be059a9a15cca09ae3457"
+          ]
+        },
+        {
+          "after": 7.183,
+          "starts": 2,
+          "paid": [
+            "b27f850642d328b8a29273216918e07c94b5181a229875966333318b3918052b"
+          ]
+        },
+        {
+          "after": 7.271,
+          "starts": 2,
+          "paid": [
+            "0abee554341fb83b517abefe3f2b6d724057bbdfaa58f9acf7c7760de6e69aba"
+          ]
+        },
+        {
+          "after": 7.357,
+          "starts": 2,
+          "paid": [
+            "c23ad452e3585afeff4c6308814bf501e02b5bc913644c925970fc2c86cfa4cb"
+          ]
+        },
+        {
+          "after": 7.556,
+          "starts": 2,
+          "paid": [
+            "d7079e13ce79adf248023b7483b8c129c9bcab45e22e733ee02a70aee0dede7d"
+          ]
+        },
+        {
+          "after": 7.551,
+          "starts": 2,
+          "paid": [
+            "7fe029a2cbd6283bd369e2588ae36e4c43ee178628881b92587728f95eeccbb0"
+          ]
+        },
+        {
+          "after": 7.63,
+          "starts": 2,
+          "paid": [
+            "8afa8a1cd7f52056ffc64ee4031e5d448e5d8ed644d859deca639a3ac8e5a3bf"
+          ]
+        },
+        {
+          "after": 7.717,
+          "starts": 2,
+          "paid": [
+            "dd970afb762a5ee9bde2bb72d646e5557f0204def84930cb3de158f9304ded0e"
+          ]
+        },
+        {
+          "after": 7.819,
+          "starts": 2,
+          "paid": [
+            "8a21d2933bfe097d96543eb6c971386d8b0f15a2336ef8f4294f8a570fd0e9bc"
+          ]
+        },
+        {
+          "after": 7.901,
+          "starts": 2,
+          "paid": [
+            "97a4bac994a7de79d6370bc541b8c0b18edf3d1b9b51987dd92479c394405dc5"
+          ]
+        },
+        {
+          "after": 7.999,
+          "starts": 2,
+          "paid": [
+            "43a9c83f84a56eecade4918332ac84c2fef318a95b18fd53f8e1793dfbd33815"
+          ]
+        },
+        {
+          "after": 8.08,
+          "starts": 2,
+          "paid": [
+            "cd848349d61586135e1dc3035d756536debda4a2068b2aae11bd4dfbe0b9aeb3"
+          ]
+        },
+        {
+          "after": 8.166,
+          "starts": 2,
+          "paid": [
+            "045232c9657929a1faa963f8ea43097129874400726755ff86787bee8987e254"
+          ]
+        },
+        {
+          "after": 8.262,
+          "starts": 2,
+          "paid": [
+            "a2b0520549a0981f291933758f925f3574e8caa16b3360bf86c20d6dba280fde"
+          ]
+        },
+        {
+          "after": 8.36,
+          "starts": 2,
+          "paid": [
+            "6ef3dd46470b7620ca30a357787110a9658baf381f17d094ceba45389c59fa50"
+          ]
+        },
+        {
+          "after": 8.448,
+          "starts": 2,
+          "paid": [
+            "01bc0e4160039826dc9d452feed2d440ae3500de81ff9bcc7f2a73cf4937c3e0"
+          ]
+        },
+        {
+          "after": 8.531,
+          "starts": 2,
+          "paid": [
+            "f917ffaec50a507493423bde64ce3707243d9eb9f8367ad26cc9db04bef33933"
+          ]
+        },
+        {
+          "after": 8.626,
+          "starts": 2,
+          "paid": [
+            "63459cc779d794dcf289fb0e24e5c5d3304660b2bde2b33a61d615fdfe5bfb96"
+          ]
+        },
+        {
+          "after": 8.706,
+          "starts": 2,
+          "paid": [
+            "ae2537cf6736781fa3c8db71128d2d5d6dd0dfacfaaf35455c972cfb4d4586a2"
+          ]
+        },
+        {
+          "after": 8.797,
+          "starts": 2,
+          "paid": [
+            "05c11ce447624c7bb56f980389a1654c66305d58d5cbf8ebaf37d73144be7b36"
+          ]
+        },
+        {
+          "after": 8.883,
+          "starts": 2,
+          "paid": [
+            "fc46dac3c4b6ab6492c4718a9d1b0a63089a9f796a1f6058568309e86a65caa7"
+          ]
+        },
+        {
+          "after": 8.982,
+          "starts": 2,
+          "paid": [
+            "2ff6786b148718da0a244fa5415e5dc58bb20c738e830b0b67476fdfcbae93f8"
+          ]
+        }
+      ],
+      "over": [
+        {
+          "after": 5.043,
+          "starts": 1,
+          "paid": [
+            "8c534b9103f60749f45cd9d2432433ea7399c2e66ea17d813388ac746dd63a4e"
+          ]
+        },
+        {
+          "after": 4.887,
+          "starts": 1,
+          "paid": [
+            "5d644ce5e7c39cc2ce10a3d0b36ba41bbdc579eea3c93d393efcb1cdf3cb3e76"
+          ]
+        },
+        {
+          "after": 4.712,
+          "starts": 1,
+          "paid": [
+            "60c94e6d24c174b2e15bed3fbc9cba0b36290aaf23c0b05044e5be7162961654"
+          ]
+        },
+        {
+          "after": 4.973,
+          "starts": 1,
+          "paid": [
+            "75243cd42fc6dab6628ddf5d45f1173808be9aac318045ade7198f6745f453e6"
+          ]
+        },
+        {
+          "after": 4.931,
+          "starts": 1,
+          "paid": [
+            "fd2545faeca489ec50c0be35b1fc6ede65f2e38addc5ce275e8628f0e9e6b1ed"
+          ]
+        },
+        {
+          "after": 4.794,
+          "starts": 1,
+          "paid": [
+            "75cb541eca27d5672521c52e4409e84f8379a41f6b4db75dc53da842b9344a4b"
+          ]
+        },
+        {
+          "after": 5.14,
+          "starts": 1,
+          "paid": [
+            "8f89d3cedaa5cde7d6b77e5f9c6f6be20aaa7c742ddbacc15d28b85bcf7a5f4b"
+          ]
+        },
+        {
+          "after": 4.776,
+          "starts": 1,
+          "paid": [
+            "ed0471cbba15ccc189bfa64ac21b0774016efb380b4a7ae2f4630ff318606691"
+          ]
+        },
+        {
+          "after": 5.19,
+          "starts": 1,
+          "paid": [
+            "227eca96e10c8c6045043914582629d85879d7b8557d8641e5ecf2c681b2c636"
+          ]
+        },
+        {
+          "after": 4.758,
+          "starts": 1,
+          "paid": [
+            "5b34fb8cc83dc5d55fea97cb69f6a0fa498e55edf7102ac4337b80674a070619"
+          ]
+        },
+        {
+          "after": 5.101,
+          "starts": 1,
+          "paid": [
+            "df24b39affb9feccc9663388dfb5f94668ab6cae9dc44d27736b551c4eaa7d57"
+          ]
+        },
+        {
+          "after": 5.007,
+          "starts": 1,
+          "paid": [
+            "e86b60f3828939db5a96927e862f9cb162aeb075c3378910b359320fd17164ab"
+          ]
+        },
+        {
+          "after": 4.592,
+          "starts": 1,
+          "paid": [
+            "c04c7b4d7bd13459b784ac29db2b3d8cbd8e1349cbf2074570f9479f452b4b36"
+          ]
+        },
+        {
+          "after": 5.416,
+          "starts": 1,
+          "paid": [
+            "78ce60bd4bea3e85117bbaaa14e00d396eb4cb6ec045a75c262c720e6f6f1ac7"
+          ]
+        },
+        {
+          "after": 4.744,
+          "starts": 1,
+          "paid": [
+            "386efb4090bd99f91daa8ee0c639c248ae64517e7981f2d69f17e3b0b56053e3"
+          ]
+        },
+        {
+          "after": 4.449,
+          "starts": 1,
+          "paid": [
+            "c3ef9e2f4f4d5bf9cbc0e410e4846dbdd012efc82df9cf0df4927903bbad9ff3"
+          ]
+        },
+        {
+          "after": 5.822,
+          "starts": 1,
+          "paid": [
+            "f3aaac5a1fa0213ff535c5f83b953e93f9fbd00465bb81fafbb0bf9a64c0193c"
+          ]
+        },
+        {
+          "after": 5.425,
+          "starts": 1,
+          "paid": [
+            "ba4484177344b708959bf103e7f797f370e52f7bbd17d0492795fb6ebc968cb8"
+          ]
+        },
+        {
+          "after": 4.728,
+          "starts": 1,
+          "paid": [
+            "d75b04cbb3b58b03830ca15d507a27ea1b9558ab53e4fa9ff7ddf1d0e57adaa2"
+          ]
+        },
+        {
+          "after": 7.061,
+          "starts": 1,
+          "paid": [
+            "9a5a7da285ec5c1b44134bc4eff5c967086f5049f659c5b08347413f86b21302"
+          ]
+        },
+        {
+          "after": 4.564,
+          "starts": 1,
+          "paid": [
+            "4a641763443061d3f2c04cb7cb08a164ca8814eebc9e59ee6b3f94ca2912ed8a"
+          ]
+        },
+        {
+          "after": 4.584,
+          "starts": 1,
+          "paid": [
+            "8cf33388313fe7193f2593074292386b234861d86642e8ae87ecd0ef37a0055f"
+          ]
+        },
+        {
+          "after": 5.809,
+          "starts": 1,
+          "paid": [
+            "026c236cd240ad3effd0b993deace2991278f2663ce65e0d3846da127bc75b66"
+          ]
+        },
+        {
+          "after": 6.386,
+          "starts": 1,
+          "paid": [
+            "745f24b673d29f88b3f4653b097200225fb04f37388a663c44f2cf73cfc447a1"
+          ]
+        },
+        {
+          "after": 4.643,
+          "starts": 1,
+          "paid": [
+            "fe34736719321780e1ad169c716d99ce910a05eaccd95e64f78afdf33d39f4c5"
+          ]
+        },
+        {
+          "after": 5.663,
+          "starts": 1,
+          "paid": [
+            "4cc61a67d096d0df52c7affaf627eb14253e64683557d62e05c4082a84ef22de"
+          ]
+        },
+        {
+          "after": 6.349,
+          "starts": 1,
+          "paid": [
+            "f0c398555bb2cb57fac675d7cccfcc6fd8c2b8b0944ae44a418abf215a6cb0d0"
+          ]
+        },
+        {
+          "after": 5.54,
+          "starts": 1,
+          "paid": [
+            "05d3146c2f69d9acfbfcd50b1121c6089ebb54597399bce2218e23798e78e72d"
+          ]
+        },
+        {
+          "after": 6.157,
+          "starts": 1,
+          "paid": [
+            "2c85543274df29c85fd53d031fbf819f3603c14d7e96c10db704a001999feb39"
+          ]
+        },
+        {
+          "after": 4.938,
+          "starts": 1,
+          "paid": [
+            "ed5920374631f5684959c592966de2be31cb85dafc73c4a07451d9afdac27896"
+          ]
+        },
+        {
+          "after": 5.188,
+          "starts": 1,
+          "paid": [
+            "b3949a3de93d0f435397b8b715af29cb270e5375361c701e29b825117134fdc3"
+          ]
+        },
+        {
+          "after": 5.687,
+          "starts": 1,
+          "paid": [
+            "f7aa9ec381ab200db427c6fa1d80966049945908a8c910bd467d570d2adebd23"
+          ]
+        },
+        {
+          "after": 6.207,
+          "starts": 1,
+          "paid": [
+            "25b4dad8f19816270fb4741046e10f0d8c8c3447c68bafb905db051b5b8b603b"
+          ]
+        },
+        {
+          "after": 4.544,
+          "starts": 1,
+          "paid": [
+            "07ef030e136c75dba1910bbac51179d8c419d94a253fe894ddd124f8e65ef33a"
+          ]
+        },
+        {
+          "after": 5.561,
+          "starts": 1,
+          "paid": [
+            "eafbd0a41e37906cb80ea67b4de3cf7384bc9b784b1cf8a10b60029e3ee443e1"
+          ]
+        },
+        {
+          "after": 6.012,
+          "starts": 1,
+          "paid": [
+            "cc2128e2680e23328ebc505063cd74bb00d44248c042a93aa8d2ccbd29ad4d6c"
+          ]
+        },
+        {
+          "after": 5.97,
+          "starts": 1,
+          "paid": [
+            "1c81f2ae1df9c07a6f63b03132da3d391372dbcd063ebc3b668c4faba463322a"
+          ]
+        },
+        {
+          "after": 5.861,
+          "starts": 1,
+          "paid": [
+            "faf5d98c38dc5e580ecb6006fa040aa80600936ccac89e04d874d9c856b9d114"
+          ]
+        },
+        {
+          "after": 4.714,
+          "starts": 1,
+          "paid": [
+            "a7292c34a8567bab1557fa699c7ec6851a2a38e42afb6b2b286b12af06cee500"
+          ]
+        },
+        {
+          "after": 5.379,
+          "starts": 1,
+          "paid": [
+            "78b50911cdc1fae6bb699ed50b17057461b1a4170c1554b80dbc6b84f01e360b"
+          ]
+        },
+        {
+          "after": 4.652,
+          "starts": 1,
+          "paid": [
+            "9a1fd7006237fc16dad0ccda5de6c6b8f6b963474c15f8b885cb94d6ebcf55ed"
+          ]
+        },
+        {
+          "after": 4.862,
+          "starts": 1,
+          "paid": [
+            "ee81fdf9da27b1c33f462be4dea4bc6e4527bc353d49410a0bcf99df231ade0d"
+          ]
+        },
+        {
+          "after": 5.642,
+          "starts": 1,
+          "paid": [
+            "21a22f8ae5b7155e33057505bd5d6f1b8e5d4e4e46d7cc0241d5b43928dbc8a4"
+          ]
+        }
+      ]
+    }
+  ]
+}

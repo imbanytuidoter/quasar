@@ -1,0 +1,211 @@
+{
+  "network": "testnet",
+  "endedAt": "2026-12-27T22:37:02.548Z",
+  "price": "0.1",
+  "accounts": [
+    "CCKIIMBMURYJ757WQX4CGNGQFVH3KS2M2NFHU7MOHZ6QVNVOB5MA2O6H",
+    "CAUL62F662PIOT5YPQUGH4LDKZ7EEOMBVWKHBULC2QTALXCABHLNECQN"
+  ],
+  "purchases": [
+    {
+      "took": 3.443,
+      "paid": "6e284184e0aeb6a9e6f97909c5d366b34cefa804d4c7cc44ba24070605fd9042"
+    },
+    {
+      "took": 3.477,
+      "paid": "7c9a2a6d8d5c8b5462e5aa0a0e7c2e4e7bf4b041e2667e896d14ccd9189cbced"
+    },
+    {
+      "took": 3.909,
+      "paid": "bc45130e5487b98c2edba0afad640a5af71e36c38702f0d35231a5f5596995aa"
+    },
+    {
+      "took": 4.014,
+      "paid": "b1bb35e2e80887dbbb9b33fb6f92edde7f5733dcede133983b5f0e1ae15ab93b"
+    },
+    {
+      "took": 4.035,
+      "paid": "6bffecd73c71818640709a9ee591d5fbb503dfde5432ecafbd9d595a056e98d7"
+    },
+    {
+      "took": 4.178,
+      "paid": "f4261bf2350da3a0e6459ae5837109d3bdf68196c102150b865143d5ce7bff2d"
+    },
+    {
+      "took": 4.305,
+      "paid": "72575ecc37ad39e0c978c3fd550a6f41250c5713065fc3831dda5c7b948d4187"
+    },
+    {
+      "took": 4.345,
+      "paid": "64b1465ba79b7030bda37a53ef2e4591620765667840b6a864b5ea1e5e4bf6fa"
+    },
+    {
+      "took": 4.629,
+      "paid": "11ff2ee32a596c139a9d82bebdd1b1a4928a705a2eb8ab5313fd9094d1d0b8f0"
+    },
+    {
+      "took": 4.643,
+      "paid": "600a5e2511ea7b2585e64213d04c84c217c53f6ec9e1e54a11551d545349f0f7"
+    },
+    {
+      "took": 4.664,
+      "paid": "8b3af402d70a70f3e2396e5d0a5156cd6e32779c6c51f3a02f757eecd8017298"
+    },
+    {
+      "took": 4.953,
+      "paid": "3ef4b54aec03e30aae972ccf7b2f3fa67da53a40e97d387c7d95f1c0b6541e39"
+    },
+    {
+      "took": 5.064,
+      "paid": "8416cfafe4260668d29205d4155b4b9ecc67fe1af1bf703eb4b49f8de030539b"
+    },
+    {
+      "took": 5.101,
+      "paid": "e90202b2b2682dd1a316eff36a526025df9be3b8c83752187af85a03aa325006"
+    },
+    {
+      "took": 5.119,
+      "paid": "5bdb116c01c8f8e5242a71923f97f5288b2dde1fa016b2018f1cbb802c484015"
+    },
+    {
+      "took": 5.285,
+      "paid": "e369f2f75b54b94d615a2922b8182e41e9a33506b41e4dbff0efca91e0f98f0b"
+    },
+    {
+      "took": 5.39,
+      "paid": "d333b2079c41fbb8bb169891780cd97eb5fb3f645d47e9f85f0154b6cfbfe7ff"
+    },
+    {
+      "took": 5.576,
+      "paid": "175fbac00e57a1da6fdce6359aa5e58865469bb4e815be9e5dccb7ee29ae8c2c"
+    },
+    {
+      "took": 5.628,
+      "paid": "41cb897de8ec323763cfa7628cd2e70f05223c051c8f51b1aac1463bdcc57c7b"
+    },
+    {
+      "took": 5.733,
+      "paid": "dd9d8ead0176756ba5b84d331b623c0a07068dbe780318db6314edbd0ba7de14"
+    },
+    {
+      "took": 5.811,
+      "paid": "b586f5d37936ff2a8a68308b33f7332d7e7fd04233b3a7755b6669d8f530cf2b"
+    },
+    {
+      "took": 5.861,
+      "paid": "c13a1631cdba86eeea7e52559a69a60e8bfadc6cfff04dff8cd3e566ffeb0749"
+    },
+    {
+      "took": 5.863,
+      "paid": "3d345e7d07541847120c3e35deebf2483fb6b5602d2075eded0a174ef0357653"
+    },
+    {
+      "took": 6.141,
+      "paid": "a999c97e00c19d9bb367cd6f75689541b3a5540548d4311a2e3e00b748ebe4f2"
+    },
+    {
+      "took": 6.154,
+      "paid": "64cba40293fa5ffdc87096f23e6425ee52455e5c5c1765d809f3518661a3b0ab"
+    },
+    {
+      "took": 6.203,
+      "paid": "c2bb1fed4dfdab94c7fd640156a19ab45a9f2583fa8a5226d8e83406eaa02b7d"
+    },
+    {
+      "took": 6.454,
+      "paid": "871547212b43ce1cad8e49a5c58859b96609416508f79c082b35807e5044bdcd"
+    },
+    {
+      "took": 6.513,
+      "paid": "6663a401450a671cfb2dd0983aa7f43f9f8d53f73bdf589ef0dc0b2ed43555a9"
+    },
+    {
+      "took": 6.696,
+      "paid": "1177c79acc0bdebaee6d4d35cc01ad8153e45088be70a8ac83adafe6c09f21bc"
+    },
+    {
+      "took": 6.735,
+      "paid": "5b266c60c8d1cb4264cbcdf83ef2022affe2da134ec367e3a9a4c482103295da"
+    },
+    {
+      "took": 6.905,
+      "paid": "01c0ea4c5b679fd4a73cc542a2aea4b65cd2a3a1951a12e148e094a80a5d0bd0"
+    },
+    {
+      "took": 7.027,
+      "paid": "6a01f23e3238bf530488a64333f76b6da7227b1d8e3f4ba8744f3972a30157f6"
+    },
+    {
+      "took": 7.028,
+      "paid": "9f7c6ee0c558bbdd08a8fe3719eaf94934e760e77b919ff63a6dce3c32fcc3f6"
+    },
+    {
+      "took": 7.103,
+      "paid": "09940ce4df00192c658860a2165a4a5f539cfb3fc59071071a6c225711fb5f22"
+    },
+    {
+      "took": 7.121,
+      "paid": "5a571ddafe0aa2a34d91b6688a508b757013e6b3f0bebba6c5bf73ca392af214"
+    },
+    {
+      "took": 7.193,
+      "paid": "a4bdf9379bd7a0d77bd4de5526624e61f046f00822bdd6c4af48b8a49bb20c29"
+    },
+    {
+      "took": 7.221,
+      "paid": "b03f10be494d5c044c36581d0b59fa34fa646ad31137cbf477ecff9b8acc1ce3"
+    },
+    {
+      "took": 7.298,
+      "paid": "418347a7665b33c3c9254bccacf10e7c0d318669450d1ede9b1a36ee0c6f0cbe"
+    },
+    {
+      "took": 7.67,
+      "paid": "bea3c6b4a9b938f6773e3fc39cb3d450302f56a40e77c6d9fa7524bca319c4be"
+    },
+    {
+      "took": 7.691,
+      "paid": "f4be6bbb7268b102a12454b7e5b9266b2f28263706d69076065f28003bf7b50e"
+    },
+    {
+      "took": 8.107,
+      "paid": "e0b56eb37aa69e35d36661ac4f2611c6e252aec3438fd8e9de1e342ed289e36c"
+    },
+    {
+      "took": 8.326,
+      "paid": "c1ffeabdbbb9f6604faf21d1b0e75a3449d59a5b873b66f0f3f71aeff6dc5687"
+    },
+    {
+      "took": 8.468,
+      "paid": "06dce744ec3bc61fb12af113cb99fa11747e32e7754e0c2fe67f228704d2d3ec"
+    },
+    {
+      "took": 8.524,
+      "paid": "26db29aa9ae19665c361328fae4f9b18fcd422f9644246080452c2bd05085be4"
+    },
+    {
+      "took": 8.576,
+      "paid": "775c6e2eff5e884fb1aff437946d0618d7d4422292103467426ba2d0802cda96"
+    },
+    {
+      "took": 8.635,
+      "paid": "cd85a5948668016bdc7768a58ed4c24b138d2b095eef1782b72472a6858b0a27"
+    },
+    {
+      "took": 8.909,
+      "paid": "aa94426ab2c57459e7ae78ded56111adf57f9c60891c183a1fec636d2706599f"
+    },
+    {
+      "took": 8.927,
+      "paid": "b0ed0c058da5bb22f8f1b713d8f619b6801ca140d122d5aadf497aa64b622159"
+    },
+    {
+      "took": 8.93,
+      "paid": "d83067c8df2789fdd6503ec9dcb33ef621d0d86efe4ad8729ccbacbd4d3bf38a"
+    },
+    {
+      "took": 8.936,
+      "paid": "72655d40d75845b32e55eed2dcb1e6c542e407380d4a84ccdefb004c2436288f"
+    }
+  ]
+}

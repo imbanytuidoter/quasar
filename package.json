@@ -1,0 +1,46 @@
+{
+  "name": "quasar-account",
+  "version": "0.1.0",
+  "description": "A wallet for AI agents on Stellar that remembers what it paid for: if your agent crashes after an x402 payment, its next call finds that payment instead of paying again",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./js/wallet.js",
+    "./memory": "./x402/memory.js",
+    "./scheme": "./x402/scheme.js",
+    "./keys": "./js/keys.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "verify": "node verify.js",
+    "demo": "node demo.js",
+    "try": "node try/serve.js",
+    "crashes": "node crashes.js",
+    "test": "node --test \"test/*.test.js\"",
+    "test:contract": "cargo test",
+    "lint": "npx --yes oxlint@1.99.0 --deny-warnings --allow no-control-regex",
+    "build:contract": "stellar contract build --out-dir wasm"
+  },
+  "dependencies": {
+    "@fontsource-variable/golos-text": "5.3.1",
+    "@hono/node-server": "2.1.13",
+    "@noble/post-quantum": "0.8.0",
+    "@stellar/stellar-sdk": "17.5.0",
+    "@x402/core": "2.35.0",
+    "@x402/extensions": "2.35.0",
+    "@x402/hono": "2.35.0",
+    "@x402/stellar": "2.35.0",
+    "hono": "4.13.28"
+  },
+  "overrides": {
+    "axios": "1.23.0"
+  },
+  "devDependencies": {
+    "@x402/fetch": "2.35.0",
+    "buffer": "6.0.3",
+    "esbuild": "0.28.2"
+  }
+}
