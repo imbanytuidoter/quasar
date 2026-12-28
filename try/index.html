@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://soroban-testnet.stellar.org https://friendbot.stellar.org https://horizon-testnet.stellar.org; base-uri 'none'; form-action 'none'">
+<title>Try Quasar in your browser</title>
+<meta name="description" content="Open an account for an AI agent on Stellar testnet. Kill the agent right after it has paid for a page, and see the page come without a second payment.">
+<meta name="theme-color" content="#8fc4ee">
+<link rel="icon" href="panel/icon.png">
+<link rel="stylesheet" href="panel/panel.css">
+<link rel="stylesheet" href="try.css">
+<script src="js/start.js" type="module"></script>
+</head>
+<body>
+<section id="start">
+  <b class="logo">Quasar</b>
+  <h1><span>Kill an agent right after it pays.</span> <span>Then start it again.</span></h1>
+  <p>This opens a real account on Stellar testnet, in about half a minute. Nothing to install, no sign-up.</p>
+  <button id="open" type="button" disabled>Open an account</button>
+  <p id="step" role="status"><span>This page needs JavaScript and a web server. In Quasar's folder, npm run try starts one.</span></p>
+</section>
+
+<main id="world" hidden>
+  <div id="side">
+    <fieldset id="who">
+      <legend>Who is at work</legend>
+      <label><input type="radio" name="who" value="agent" checked>Your agent</label>
+      <label><input type="radio" name="who" value="thief">A thief</label>
+      <label id="to-panel"><input id="see-panel" type="radio" name="who" value="panel">Your panel<span id="waiting"></span></label>
+    </fieldset>
+
+    <section id="agent" aria-label="Your agent">
+      <p>Your agent buys a page from a shop for 0.25 XLM. You have approved this shop: 0.25 XLM in one payment, 0.5 a day.</p>
+      <ul>
+        <li><button id="die" type="button" data-doing="Buying">Buy the page and kill the agent</button><p>Its program dies as soon as the shop has the money. The page never arrives.</p><div class="said" role="status"></div></li>
+        <li hidden><button id="again" type="button" data-doing="Starting">Start the agent again</button><p>It makes the same call.</p><div class="said" role="status"></div></li>
+        <li><button id="buy" type="button" data-doing="Buying">Buy the page</button><div class="said" role="status"></div></li>
+        <li hidden><button id="ask" type="button" data-doing="Asking">Ask the owner for more</button><div class="said" role="status"></div></li>
+        <li><button id="rob" type="button">Now rob the agent</button></li>
+      </ul>
+    </section>
+
+    <section id="thief" aria-label="A thief">
+      <p>Now you are the thief, with a copy of the agent's key:</p>
+      <code id="key"></code>
+      <ul>
+        <li><button id="send" type="button" data-doing="Sending">Send yourself 50 XLM</button><div class="said" role="status"></div></li>
+        <li><button id="overpay" type="button" data-doing="Paying">Pay the shop 5 XLM at once</button><div class="said" role="status"></div></li>
+        <li><button id="raise" type="button" data-doing="Raising it">Raise the limit to 1,000 XLM</button><div class="said" role="status"></div></li>
+        <li><button id="replace" type="button" data-doing="Putting it in">Put in a key of your own</button><div class="said" role="status"></div></li>
+        <li><button id="spend" type="button" data-doing="Paying">Spend what the limits leave</button><div class="said" role="status"></div></li>
+      </ul>
+      <p>To stop the thief, replace the agent key in <label for="see-panel">your panel</label>. Then try again.</p>
+    </section>
+
+    <p id="real">This is the code of Quasar itself, and every payment and every attempt of the thief is a transaction on testnet. There is no AI model here: the buttons make the calls that an agent makes over MCP. The shop and its x402 facilitator run in this page too. When you close it, the keys are gone. <a href="licences.txt">Licences</a></p>
+  </div>
+  <iframe id="panel" title="Your panel"></iframe>
+</main>
+</body>
+</html>

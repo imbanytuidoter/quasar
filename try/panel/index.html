@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quasar panel</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="panel.css">
+<script src="ask.js"></script>
+<link rel="stylesheet" href="here.css">
+<script src="panel.js" type="module"></script>
+</head>
+<body data-state="loading">
+<header>
+  <div class="wire" aria-hidden="true">
+    <i class="bird"></i><i class="bird"></i><i class="bird"></i><i class="bird"></i><i class="bird"></i><i class="bird"></i><i class="bird"></i>
+  </div>
+  <div class="top"><b class="logo">Quasar</b><a id="explorer" target="_blank" rel="noopener"></a></div>
+  <div class="sum">
+    <h1 id="balance">Reading the account</h1>
+    <p id="today"></p>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="services-title">
+    <div class="head"><h2 id="services-title">Services your agent may pay</h2><button id="add" type="button">Add a service</button></div>
+
+    <ul id="requests"></ul>
+    <ul id="unfinished"></ul>
+
+    <form id="approve" hidden>
+      <h3 id="approve-title"></h3>
+      <div class="ask">
+        <label for="target">Paid page or Stellar address</label>
+        <div class="line"><input id="target" autocomplete="off" spellcheck="false" required><button id="check" type="submit">Check the price</button></div>
+      </div>
+      <div class="limits" hidden>
+        <p id="offer"></p>
+        <div class="fields">
+          <div><label for="per-day">At most a day, <span class="unit"></span></label><input id="per-day" inputmode="decimal" autocomplete="off"></div>
+          <div><label for="per-payment">At most a payment, <span class="unit"></span></label><input id="per-payment" inputmode="decimal" autocomplete="off"></div>
+          <div><label for="days">Ends</label><select id="days"><option value="1">in a day</option><option value="7">in a week</option><option value="30" selected>in a month</option><option value="365">in a year</option><option value="">never</option></select></div>
+        </div>
+      </div>
+      <p class="error" id="approve-error" role="alert"></p>
+      <div class="actions"><button id="submit" type="submit" hidden>Approve</button><button id="cancel" type="button" class="quiet">Cancel</button></div>
+    </form>
+
+    <ul id="services"></ul>
+    <p id="in-all" class="empty" hidden></p>
+    <p id="no-services" class="empty" hidden>No approved service is on the list here.</p>
+  </section>
+
+  <aside>
+    <section aria-labelledby="key-title">
+      <h2 id="key-title">Agent key</h2>
+      <p id="key-state"></p>
+      <div class="actions"><button id="replace-key" type="button" class="quiet">Replace</button><button id="remove-key" type="button" class="quiet stop">Turn off</button></div>
+    </section>
+    <section id="unlocked" aria-labelledby="owner-title" hidden>
+      <h2 id="owner-title">Your key</h2>
+      <p>It has no password, so an agent that can run commands on this computer could raise its own limits, and send all the money away.</p>
+      <p>Lock it in a terminal: <code>node quasar owner-key password</code></p>
+    </section>
+    <section aria-labelledby="account-title">
+      <h2 id="account-title">Account</h2>
+      <p id="active"></p>
+      <div class="actions"><button id="renew" type="button" class="quiet">Extend to 30 days</button><button id="copy-address" type="button" class="quiet">Copy address</button></div>
+    </section>
+    <section aria-labelledby="connect-title">
+      <h2 id="connect-title">Connect an agent</h2>
+      <p>Add Quasar to the MCP settings of your agent.</p>
+      <div class="actions"><button id="copy" type="button" class="quiet">Copy settings</button></div>
+    </section>
+  </aside>
+
+  <section aria-labelledby="payments-title">
+    <h2 id="payments-title">Payments in the last 24 hours</h2>
+    <ol id="payments"></ol>
+    <p id="no-payments" class="empty">Reading them.</p>
+    <button id="all-payments" type="button" class="quiet" hidden></button>
+  </section>
+</main>
+
+<p id="note" role="status" hidden><span></span> <a target="_blank" rel="noopener">See the transaction</a></p>
+
+<dialog id="ask" aria-labelledby="ask-title">
+  <form method="dialog">
+    <h2 id="ask-title">The owner key is locked</h2>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="off" required>
+    <p class="error" id="ask-error" role="alert"></p>
+    <div class="actions"><button value="ok" type="submit">Continue</button><button id="ask-cancel" type="button" class="quiet">Cancel</button></div>
+  </form>
+</dialog>
+</body>
+</html>

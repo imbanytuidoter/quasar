@@ -1,0 +1,55 @@
+/* The page around the panel. Letters, colours and buttons are the panel's own: its styles come first. */
+#start { --view: max(100vw, 160dvh); position: relative; isolation: isolate; display: grid; place-content: center; justify-items: center; min-height: 100dvh; padding: 5rem 20px 36dvh; overflow: hidden; background: #8fc4ee; color: #0d2242; text-align: center; }
+#start::before { content: ''; position: absolute; z-index: -1; left: calc((100% - var(--view)) * .5); bottom: 0; width: var(--view); aspect-ratio: 1600 / 600; background: url(panel/wire.webp) 0 0 / 100% 100%; mask-image: linear-gradient(transparent, #000 30%); }
+#start .logo { position: absolute; top: 22px; left: var(--edge); }
+#start h1 span { display: block; }
+#start > p { margin-top: 1rem; max-width: 34rem; font-size: 1.2rem; font-weight: 500; letter-spacing: -.01em; text-wrap: balance; }
+#open { margin-top: 1.7rem; background: #0d2242; color: #fcfdfe; }
+#step { min-height: 1.5em; overflow-wrap: anywhere; }
+/* Seen only if the code of the page is not there after a while: it takes these words away. */
+#step span { animation: late 0s 4s both; }
+@keyframes late { from { visibility: hidden; } to { visibility: visible; } }
+
+#world { grid-template: 100dvh / clamp(21rem, 30vw, 27rem) minmax(0, 1fr); gap: 0; padding: 0; }
+#side { overflow-y: auto; padding: 1.1rem 1.7rem 2rem; border-right: 1px solid var(--line); }
+#panel { width: 100%; height: 100%; border: 0; }
+
+#who { display: flex; gap: 1.5rem; margin-bottom: 1.2rem; padding: 0; border: 0; }
+#who legend, #who input { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; }
+#who label { position: relative; margin: 0; padding: .6rem 0; border-bottom: 2px solid transparent; font-size: 1.15rem; font-weight: 600; letter-spacing: -.01em; color: var(--soft); cursor: pointer; }
+#who label:has(:checked) { border-color: currentColor; color: var(--ink); }
+#who label:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+#to-panel { display: none; }
+body:not(:has([value=thief]:checked)) #thief, body:has([value=thief]:checked) #agent { display: none; }
+
+#side ul { display: grid; gap: 1rem; margin-top: 1.4rem; }
+#side li > p, #thief > ul + p { margin-top: .5rem; color: var(--soft); }
+#side li > p { padding-left: 1.15rem; }
+#key { margin-top: .7rem; overflow-wrap: anywhere; }
+/* As far in as the words of the button above it. */
+.said { padding-left: 1.15rem; color: var(--soft); white-space: pre-line; overflow-wrap: anywhere; }
+.said p { margin-top: .5rem; }
+.said .main { color: var(--ink); font-weight: 500; }
+.said .main::first-letter { text-transform: uppercase; }
+#thief > ul + p { margin-top: 1.4rem; }
+#side p label { display: inline; margin: 0; font-weight: inherit; pointer-events: none; }
+#real { margin-top: 2.4rem; padding-top: 1.3rem; border-top: 1px solid var(--line); font-size: 1rem; color: var(--soft); }
+
+/* Side by side they would have no room, so the panel gets a place of its own. */
+@media (max-width: 60rem) {
+  #world { display: block; }
+  #side { min-height: 100dvh; overflow: visible; padding: 0 20px 2rem; border: 0; }
+  #who { position: sticky; top: 0; z-index: 1; justify-content: space-between; margin: 0 -20px 1.2rem; padding: .4rem 20px 0; background: var(--bg); }
+  #side li { scroll-margin-top: 4.5rem; }
+  #to-panel { display: block; }
+  #side p label { text-decoration: underline; text-underline-offset: 3px; pointer-events: auto; cursor: pointer; }
+  #panel { display: none; }
+  body:has([value=panel]:checked) :is(#agent, #real) { display: none; }
+  body:has([value=panel]:checked) #side { min-height: 0; padding-bottom: 0; }
+  body:has([value=panel]:checked) #who { margin-bottom: 0; }
+  body:has([value=panel]:checked) #panel { display: block; height: calc(100dvh - 4rem); }
+}
+@media (max-width: 28.75rem) {
+  #start h1 { font-size: min(8.7vw, 2.3rem); }
+  #start::before { left: calc((100% - var(--view)) * .9); }
+}
