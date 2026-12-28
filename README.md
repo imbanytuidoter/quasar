@@ -26,7 +26,7 @@ The buyer here is a program without an AI model: Quasar's command line, or [a sh
 client. An agent reaches the same code over [MCP](https://modelcontextprotocol.io), the protocol through which Cursor and other
 agents use tools.
 
-**[Try it in your browser](https://imbanytuidoter.github.io/quasar/try/)**: kill the agent right after it has paid, and start it again. It is on testnet, with nothing to install.
+**[Try it in your browser](https://quasar.imbanytui.xyz/try/)**: kill the agent right after it has paid, and start it again. It is on testnet, with nothing to install. The same page is [on GitHub Pages](https://imbanytuidoter.github.io/quasar/try/) too.
 
 [Video, two and a quarter minutes](https://imbanytuidoter.github.io/quasar/demo.mp4): what an agent loses when it crashes after paying, in numbers and why, what Quasar
 does about it, the owner's panel, and a thief with the agent's key, replayed from sessions recorded on testnet.
@@ -114,7 +114,7 @@ Unless told otherwise, the official client pays only in dollar tokens. The price
 | `npm run try` | The crash by hand, in your browser: you kill the agent and start it again, you are its owner, and then a thief who has its key | 2&nbsp;min |
 | `npm test` | 533 tests, without the network | 1&nbsp;min |
 
-`npm run try` prints the address of a page on your computer, the same one that is [online](https://imbanytuidoter.github.io/quasar/try/). Quasar, the shop and the facilitator all run in that page. A
+`npm run try` prints the address of a page on your computer, the same one that is [online](https://quasar.imbanytui.xyz/try/). Quasar, the shop and the facilitator all run in that page. A
 facilitator is the service that checks a payment and submits it to the network, and the public one at x402.org does not answer web
 pages. There is no AI model in it: the buttons make the calls that one would make. Each payment and each attempt of the thief is a
 transaction on testnet, with a link.
